@@ -1,0 +1,81 @@
+name: Deploy portfolio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-content-release
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate the published release
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+          revision=$(jq -er '.revision | select(type == "string" and test("^[a-f0-9]{40}$"))' release.json)
+          manifest="releases/$revision/manifest.json"
+          jq -e --arg revision "$revision" '.revision == $revision and .provenance == "published" and (.files | type == "array" and length > 0)' "$manifest" >/dev/null
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - name: Wait for GitHub Pages
+        env:
+          REVISION: ${{ steps.release.outputs.revision }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://ifanferdi.github.io/portfolio-content/releases/$REVISION/manifest.json"
+          expected=$(sha256sum "releases/$REVISION/manifest.json" | cut -d ' ' -f 1)
+          for attempt in {1..40}; do
+            if curl --fail --silent --show-error --max-time 20 "$url" -o "$RUNNER_TEMP/pages-manifest" &&
+               [[ "$(sha256sum "$RUNNER_TEMP/pages-manifest" | cut -d ' ' -f 1)" == "$expected" ]]; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::GitHub Pages did not publish the selected manifest."
+          exit 1
+      - name: Dispatch the portfolio release
+        env:
+          GH_TOKEN: ${{ secrets.PORTFOLIO_RELEASE_TOKEN }}
+          REVISION: ${{ steps.release.outputs.revision }}
+          PUSHED_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::error::Set PORTFOLIO_RELEASE_TOKEN to a fine-grained token with Actions write access to ifanferdi/fantastic-portofolio."
+            exit 1
+          fi
+          for attempt in {1..40}; do
+            busy=$(gh run list --repo ifanferdi/fantastic-portofolio --workflow portfolio-release.yml --limit 10 \
+              --json status --jq '[.[] | select(.status != "completed")] | length')
+            if [[ "$busy" == 0 ]]; then break; fi
+            if [[ "$attempt" == 40 ]]; then
+              echo "::error::The previous portfolio release is still running."
+              exit 1
+            fi
+            sleep 15
+          done
+          current=$(curl --fail --silent --show-error --max-time 20 \
+            https://api.github.com/repos/ifanferdi/portfolio-content/commits/main | jq -er .sha)
+          if [[ "$current" != "$PUSHED_SHA" ]]; then
+            echo "A newer main commit exists. Its workflow will handle the release."
+            exit 0
+          fi
+          curl --fail --silent --show-error --max-time 30 -D "$RUNNER_TEMP/headers" -o /dev/null https://fantastic-portofolio.vercel.app/
+          active=$(awk 'tolower($1) == "x-portfolio-content-revision:" {gsub(/\r/, "", $2); print $2}' "$RUNNER_TEMP/headers")
+          [[ "$active" =~ ^[a-f0-9]{40}$ ]] || { echo "::error::Cannot determine the active production revision."; exit 1; }
+          args=(-f "revision=$REVISION" -f proof=false -f verify_only=false)
+          if [[ "$active" != "$REVISION" ]]; then args+=(-f "retain_revision=$active"); fi
+          gh workflow run portfolio-release.yml --repo ifanferdi/fantastic-portofolio --ref main "${args[@]}"

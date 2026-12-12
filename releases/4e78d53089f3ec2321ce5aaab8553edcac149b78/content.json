@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "provenance": "fixture",
+  "profile": {
+    "name": "Ifan Ferdiansyah",
+    "roles": [
+      "Backend Developer",
+      "Fullstack Developer"
+    ],
+    "hook": "A lot of my ideas start with “There’s got to be an easier way.”",
+    "about": "I'm a software developer, and I've spent {experience} building the backend for web applications. Every app I work on starts with a problem someone is trying to solve. I like figuring out where people get stuck and what the app can do to make their work easier. Lately, I've been getting more hands-on with what people see and use on screen. I'm also trying out AI tools to see where they help me build and test ideas.",
+    "portrait": {
+      "key": "files/ifan-ferdiansyah.jpg",
+      "alt": "Ifan Ferdiansyah"
+    },
+    "resume": {
+      "key": "files/proof-cv.pdf",
+      "mediaType": "application/pdf"
+    },
+    "socials": {
+      "github": "https://github.com/ifanferdi",
+      "linkedin": "https://www.linkedin.com/in/ifanferdi/",
+      "instagram": "https://www.instagram.com/_ifanferdi/"
+    },
+    "contact": {
+      "heading": "Have something in mind?",
+      "description": "If you're building something for the web or hiring for a developer role, I'd like to hear what you have in mind.\n\nFor a project, share what you're building and where you could use a hand. For a role, send the job description and a little about the team.",
+      "email": null,
+      "whatsapp": null
+    }
+  },
+  "experience": [
+    {
+      "id": "falah-inovasi-teknologi",
+      "organization": "PT Falah Inovasi Teknologi",
+      "role": "Backend Developer",
+      "startMonth": "2022-03",
+      "endMonth": null,
+      "contributions": [
+        "Designed microservices around business domains, defined which data each service owns, and built a shared service for roles and permissions.",
+        "Connected services through APIs and a message broker. Added worker replicas and retries, with logging for messages that still failed after three attempts.",
+        "Built live notifications, used caching to reduce repeat queries, and reduced the amount of data returned by default in API responses.",
+        "Deployed containerized services in online and offline environments. Coordinated developers, vendors, and stakeholders as the technical point of contact for Unity 3D, Big Data, and LMS projects."
+      ],
+      "technologyIds": [
+        "express",
+        "grpc",
+        "rabbitmq",
+        "redis",
+        "prisma",
+        "postgresql",
+        "docker"
+      ]
+    },
+    {
+      "id": "digipro-lms-freelance",
+      "organization": "Digipro LMS",
+      "role": "Freelance Backend Developer",
+      "startMonth": "2025-12",
+      "endMonth": "2026-02",
+      "contributions": [
+        "Built APIs for courses, assignments, grading, and report cards. Defined API contracts with the frontend and design teams.",
+        "Implemented authentication and permissions for admins, teachers, and students.",
+        "Designed database schemas, set up file storage, and handled server deployment, domain configuration, and environment setup."
+      ],
+      "technologyIds": [
+        "typescript",
+        "express",
+        "postgresql",
+        "minio"
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg"
+    },
+    {
+      "id": "express",
+      "name": "Express.js",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
+    },
+    {
+      "id": "hono",
+      "name": "Hono",
+      "iconUrl": "https://svgl.app/library/hono.svg"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+    },
+    {
+      "id": "filament",
+      "name": "Filament",
+      "iconUrl": "https://filamentphp.com/favicon.ico"
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg"
+    },
+    {
+      "id": "go-fiber",
+      "name": "Go Fiber",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fiber/fiber-original.svg"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg"
+    },
+    {
+      "id": "sequelize",
+      "name": "Sequelize",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg"
+    },
+    {
+      "id": "grpc",
+      "name": "gRPC",
+      "iconUrl": "https://raw.githubusercontent.com/cncf/artwork/main/projects/grpc/horizontal/black/grpc-horizontal-black.svg"
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+    },
+    {
+      "id": "kong",
+      "name": "Kong API Gateway",
+      "iconUrl": "https://cdn.simpleicons.org/kong"
+    },
+    {
+      "id": "minio",
+      "name": "MinIO",
+      "iconUrl": "https://cdn.simpleicons.org/minio"
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "iconUrl": "https://cdn.simpleicons.org/meilisearch"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sentry/sentry-original.svg"
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opentelemetry/opentelemetry-original.svg"
+    },
+    {
+      "id": "react",
+      "name": "React.js",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"
+    },
+    {
+      "id": "next-auth",
+      "name": "NextAuth.js",
+      "iconUrl": "https://next-auth.js.org/img/logo/logo-sm.png"
+    },
+    {
+      "id": "react-hook-form",
+      "name": "React Hook Form",
+      "iconUrl": "https://cdn.simpleicons.org/reacthookform"
+    },
+    {
+      "id": "tanstack-query",
+      "name": "TanStack Query",
+      "iconUrl": "https://svgl.app/library/tanstack_light.svg"
+    },
+    {
+      "id": "zustand",
+      "name": "Zustand",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "digipro-lms",
+      "title": "Digipro LMS",
+      "typeLabel": "Learning management system",
+      "summary": "APIs for courses, assignments, and grading, with separate permissions for admins, teachers, and students.",
+      "overview": "I worked with the frontend and design teams to define API contracts for a learning management system.",
+      "role": "Freelance Backend Developer",
+      "contributions": [
+        "Built REST endpoints for courses, assignments, grading, and academic report cards.",
+        "Designed PostgreSQL schemas, integrated MinIO file storage, and implemented JWT authentication and role-based permissions."
+      ],
+      "technologyIds": [
+        "typescript",
+        "express",
+        "postgresql",
+        "minio"
+      ],
+      "publishedAt": "2026-02-10",
+      "order": 1,
+      "demoUrl": "https://example.com/digipro-lms",
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/digipro-lms-01.svg",
+          "alt": "Digipro LMS course dashboard",
+          "caption": "Course overview with progress and upcoming assignments."
+        },
+        {
+          "key": "files/projects/digipro-lms-02.svg",
+          "alt": "Digipro LMS assignment grading view"
+        },
+        {
+          "key": "files/projects/digipro-lms-03.svg",
+          "alt": "Digipro LMS student report card"
+        },
+        {
+          "key": "files/projects/digipro-lms-04.svg",
+          "alt": "Digipro LMS roles and permissions panel"
+        },
+        {
+          "key": "files/projects/digipro-lms-05.svg",
+          "alt": "Digipro LMS course editor"
+        },
+        {
+          "key": "files/projects/digipro-lms-06.svg",
+          "alt": "Digipro LMS enrollment list"
+        },
+        {
+          "key": "files/projects/digipro-lms-07.svg",
+          "alt": "Digipro LMS assignment submission review"
+        },
+        {
+          "key": "files/projects/digipro-lms-08.svg",
+          "alt": "Digipro LMS login screen"
+        },
+        {
+          "key": "files/projects/digipro-lms-09.svg",
+          "alt": "Digipro LMS student dashboard on mobile"
+        },
+        {
+          "key": "files/projects/digipro-lms-10.svg",
+          "alt": "Digipro LMS file upload dialog"
+        },
+        {
+          "key": "files/projects/digipro-lms-11.svg",
+          "alt": "Digipro LMS academic term settings"
+        }
+      ]
+    },
+    {
+      "slug": "domain-oriented-microservices",
+      "title": "Domain-oriented microservices",
+      "typeLabel": "Backend initiative at PT Falah Inovasi Teknologi",
+      "summary": "Services organized by business domain with a shared roles and permissions service.",
+      "overview": "This work defined service boundaries and database ownership across backend domains.",
+      "role": "Backend Developer",
+      "contributions": [
+        "Designed domain boundaries and database ownership using Domain-Driven Design.",
+        "Built a shared authorization service with dynamic permissions and multi-role support."
+      ],
+      "technologyIds": [
+        "express"
+      ],
+      "publishedAt": "2026-01-20",
+      "order": 2,
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/microservices-01.svg",
+          "alt": "Service boundary map for domain-oriented microservices"
+        },
+        {
+          "key": "files/projects/microservices-02.svg",
+          "alt": "Roles and permissions service flow"
+        }
+      ]
+    },
+    {
+      "slug": "rabbitmq-worker-reliability",
+      "title": "RabbitMQ worker reliability",
+      "typeLabel": "Backend initiative at PT Falah Inovasi Teknologi",
+      "summary": "Worker replicas and retry handling for asynchronous message processing.",
+      "overview": "The work improved how backend workers handled repeated processing failures.",
+      "role": "Backend Developer",
+      "contributions": [
+        "Scaled worker replicas to share message processing.",
+        "Implemented retries with a dead-letter queue and logging for messages that continued to fail after three attempts."
+      ],
+      "technologyIds": [
+        "rabbitmq"
+      ],
+      "publishedAt": "2025-12-05",
+      "order": 3,
+      "demoUrl": null,
+      "repositoryUrl": "https://github.com/ifanferdi/rabbitmq-worker-reliability",
+      "gallery": [
+        {
+          "key": "files/projects/rabbitmq-01.svg",
+          "alt": "RabbitMQ retry and dead-letter queue flow"
+        }
+      ]
+    },
+    {
+      "slug": "realtime-notifications",
+      "title": "Real-time notifications",
+      "typeLabel": "Backend initiative at PT Falah Inovasi Teknologi",
+      "summary": "Live activity updates pushed to web clients without polling.",
+      "overview": "The work delivered instant updates for activity that matters while keeping API traffic low.",
+      "role": "Backend Developer",
+      "contributions": [
+        "Built server-sent event endpoints for live notifications across web clients.",
+        "Cached repeated queries and reduced default API payloads so clients receive only what they render."
+      ],
+      "technologyIds": [
+        "express",
+        "redis",
+        "postgresql"
+      ],
+      "publishedAt": "2026-03-14",
+      "order": 4,
+      "demoUrl": "https://example.com/realtime-notifications",
+      "repositoryUrl": "https://github.com/ifanferdi/realtime-notifications",
+      "gallery": [
+        {
+          "key": "files/projects/realtime-01.svg",
+          "alt": "Live notification feed"
+        },
+        {
+          "key": "files/projects/realtime-02.svg",
+          "alt": "Server-sent event stream monitor"
+        },
+        {
+          "key": "files/projects/realtime-03.svg",
+          "alt": "Cached query timing dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "lean-api-payloads",
+      "title": "Lean API payloads",
+      "typeLabel": "Backend initiative at PT Falah Inovasi Teknologi",
+      "summary": "Default API responses trimmed to the fields each screen actually renders.",
+      "overview": "The work cut response sizes by replacing default serialization with explicit response shapes.",
+      "role": "Backend Developer",
+      "contributions": [
+        "Replaced default model serialization with explicit response shapes in Prisma queries.",
+        "Measured payload sizes before and after and kept the smaller contract in the API tests."
+      ],
+      "technologyIds": [
+        "prisma",
+        "express",
+        "postgresql"
+      ],
+      "publishedAt": "2026-04-02",
+      "order": 5,
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": []
+    },
+    {
+      "slug": "containerized-rollouts",
+      "title": "Containerized service rollouts",
+      "typeLabel": "Backend initiative at PT Falah Inovasi Teknologi",
+      "summary": "Repeatable service deployments for online and offline environments.",
+      "overview": "The work standardized how backend services shipped to different environments.",
+      "role": "Backend Developer",
+      "contributions": [
+        "Containerized backend services and documented the release steps for online and offline environments.",
+        "Coordinated rollout timing with vendors and stakeholders as the technical point of contact."
+      ],
+      "technologyIds": [
+        "docker",
+        "git"
+      ],
+      "publishedAt": "2025-11-18",
+      "order": 6,
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/rollouts-01.svg",
+          "alt": "Container rollout checklist"
+        }
+      ]
+    },
+    {
+      "slug": "course-search-service",
+      "title": "Course search service",
+      "typeLabel": "Search module for Digipro LMS",
+      "summary": "Fast course search with filters, powered by Meilisearch.",
+      "overview": "This module added course search without loading the primary database for every query.",
+      "role": "Freelance Backend Developer",
+      "contributions": [
+        "Indexed course data into Meilisearch and kept it in sync on course updates.",
+        "Built search endpoints with filters for topic, level, and instructor."
+      ],
+      "technologyIds": [
+        "meilisearch",
+        "express",
+        "postgresql"
+      ],
+      "publishedAt": "2026-05-06",
+      "order": 7,
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/course-search-01.svg",
+          "alt": "Course search results with filters"
+        },
+        {
+          "key": "files/projects/course-search-02.svg",
+          "alt": "Meilisearch index sync view"
+        }
+      ]
+    }
+  ],
+  "blog": {
+    "categories": [
+      {
+        "slug": "case-study",
+        "name": "Case Study"
+      },
+      {
+        "slug": "business-logic",
+        "name": "Business Logic"
+      },
+      {
+        "slug": "architecture",
+        "name": "Architecture"
+      }
+    ],
+    "featuredArticleSlugs": [
+      "rabbitmq-worker-failures",
+      "roles-and-permissions-in-digipro",
+      "domain-boundaries-in-microservices"
+    ],
+    "articles": [
+      {
+        "slug": "rabbitmq-worker-failures",
+        "title": "What happens when a RabbitMQ worker fails?",
+        "summary": "Using replicas and retries to keep background jobs moving.",
+        "categorySlug": "case-study",
+        "publishedAt": "2026-11-20",
+        "projectSlugs": [
+          "rabbitmq-worker-reliability"
+        ],
+        "sections": []
+      },
+      {
+        "slug": "roles-and-permissions-in-digipro",
+        "title": "Roles and permissions in Digipro LMS",
+        "summary": "How the LMS API separates access for admins, teachers, and students.",
+        "categorySlug": "business-logic",
+        "publishedAt": "2026-11-18",
+        "projectSlugs": [
+          "digipro-lms"
+        ],
+        "sections": []
+      },
+      {
+        "slug": "domain-boundaries-in-microservices",
+        "title": "Defining domain boundaries in microservices",
+        "summary": "How domain boundaries and data ownership shaped the backend services.",
+        "categorySlug": "architecture",
+        "publishedAt": "2026-11-16",
+        "projectSlugs": [],
+        "sections": []
+      },
+      {
+        "slug": "live-notifications-with-sse",
+        "title": "Sending live notifications with server-sent events",
+        "summary": "Pushing notification updates to open clients without repeated polling.",
+        "categorySlug": "architecture",
+        "publishedAt": "2026-11-14",
+        "projectSlugs": [],
+        "sections": []
+      }
+    ]
+  },
+  "homepageProjectSlugs": [
+    "digipro-lms",
+    "domain-oriented-microservices",
+    "rabbitmq-worker-reliability",
+    "realtime-notifications",
+    "lean-api-payloads",
+    "containerized-rollouts"
+  ]
+}

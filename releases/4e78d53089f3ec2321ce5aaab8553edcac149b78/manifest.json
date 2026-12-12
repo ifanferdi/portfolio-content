@@ -1,0 +1,169 @@
+{
+  "revision": "4e78d53089f3ec2321ce5aaab8553edcac149b78",
+  "provenance": "fixture",
+  "siteChecks": {
+    "category": "case-study",
+    "homeMedia": [
+      "assets/494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69/ifan-ferdiansyah.jpg",
+      "assets/a12b0df8f229b3969ddaa622d65585daf486f8cb37f6f518cba8c3d2612beb80/proof-cv.pdf"
+    ]
+  },
+  "routes": [
+    "/",
+    "/blogs",
+    "/projects",
+    "/blogs/rabbitmq-worker-failures",
+    "/blogs/roles-and-permissions-in-digipro",
+    "/blogs/domain-boundaries-in-microservices",
+    "/blogs/live-notifications-with-sse",
+    "/projects/digipro-lms",
+    "/projects/domain-oriented-microservices",
+    "/projects/rabbitmq-worker-reliability",
+    "/projects/realtime-notifications",
+    "/projects/lean-api-payloads",
+    "/projects/containerized-rollouts",
+    "/projects/course-search-service"
+  ],
+  "files": [
+    {
+      "path": "assets/0137195fdec0e87687838f3361f213c31c9755610bac649658a12c86ad94cdf3/realtime-02.svg",
+      "sha256": "0137195fdec0e87687838f3361f213c31c9755610bac649658a12c86ad94cdf3"
+    },
+    {
+      "path": "assets/04786c2a1f96d2fe297b67a824e1329bd9ab4b68bff19f911ef9a2f0347981a4/microservices-02.svg",
+      "sha256": "04786c2a1f96d2fe297b67a824e1329bd9ab4b68bff19f911ef9a2f0347981a4"
+    },
+    {
+      "path": "assets/17374876cd22cd4d2aa07c8d43726d51937e5ab0823e653c17685a9ee5dbf05e/digipro-lms-08.svg",
+      "sha256": "17374876cd22cd4d2aa07c8d43726d51937e5ab0823e653c17685a9ee5dbf05e"
+    },
+    {
+      "path": "assets/19de70781c5fbb7ad2c67966b018f053088cf701cc40c0ed323d0d97e6524397/digipro-lms-03.svg",
+      "sha256": "19de70781c5fbb7ad2c67966b018f053088cf701cc40c0ed323d0d97e6524397"
+    },
+    {
+      "path": "assets/1ba2fd00fa8ac7637693766b239f2405b9c6666363de47240fa19bb2f032ca56/digipro-lms-04.svg",
+      "sha256": "1ba2fd00fa8ac7637693766b239f2405b9c6666363de47240fa19bb2f032ca56"
+    },
+    {
+      "path": "assets/2f558afa15f7f4263075a8ae454d3af2f90223730c54652e37d000ed0d96c515/digipro-lms-02.svg",
+      "sha256": "2f558afa15f7f4263075a8ae454d3af2f90223730c54652e37d000ed0d96c515"
+    },
+    {
+      "path": "assets/36755efa93e7fca931f83050f2cc8cd1a9a5de83008c4c23059f5adbce09675d/digipro-lms-07.svg",
+      "sha256": "36755efa93e7fca931f83050f2cc8cd1a9a5de83008c4c23059f5adbce09675d"
+    },
+    {
+      "path": "assets/494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69/ifan-ferdiansyah.jpg",
+      "sha256": "494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69"
+    },
+    {
+      "path": "assets/6a2cf3906302b5769d34d9739b5e8cc47df0e920dcf38bbe4d66b04b551bc0ab/realtime-01.svg",
+      "sha256": "6a2cf3906302b5769d34d9739b5e8cc47df0e920dcf38bbe4d66b04b551bc0ab"
+    },
+    {
+      "path": "assets/767c48aae42d3525fd113fa223ef95d4f29f818d9310be14e43a61d76f1a72d2/rabbitmq-01.svg",
+      "sha256": "767c48aae42d3525fd113fa223ef95d4f29f818d9310be14e43a61d76f1a72d2"
+    },
+    {
+      "path": "assets/7e09736ef9f2d3195a6677c7f85e469eda9bdbaf32c9817e849f237cda88c9e7/digipro-lms-09.svg",
+      "sha256": "7e09736ef9f2d3195a6677c7f85e469eda9bdbaf32c9817e849f237cda88c9e7"
+    },
+    {
+      "path": "assets/7f82364a00e27a02112881d9926ba1adcf663b13b0e95bd3eb5d76692903bd51/digipro-lms-11.svg",
+      "sha256": "7f82364a00e27a02112881d9926ba1adcf663b13b0e95bd3eb5d76692903bd51"
+    },
+    {
+      "path": "assets/86b6f115fda1621abb872f3678c820c76c333752954a065dae778cf8cd1806a3/course-search-02.svg",
+      "sha256": "86b6f115fda1621abb872f3678c820c76c333752954a065dae778cf8cd1806a3"
+    },
+    {
+      "path": "assets/99e166036934e03624f3b77a057cc8e46a9a00f44d75f6d374e879acb47ed9cb/realtime-03.svg",
+      "sha256": "99e166036934e03624f3b77a057cc8e46a9a00f44d75f6d374e879acb47ed9cb"
+    },
+    {
+      "path": "assets/9ca0f0b537fb6d937cff4cb68bdd58bcadadcd9639ede45178122aac701067f8/digipro-lms-10.svg",
+      "sha256": "9ca0f0b537fb6d937cff4cb68bdd58bcadadcd9639ede45178122aac701067f8"
+    },
+    {
+      "path": "assets/a12b0df8f229b3969ddaa622d65585daf486f8cb37f6f518cba8c3d2612beb80/proof-cv.pdf",
+      "sha256": "a12b0df8f229b3969ddaa622d65585daf486f8cb37f6f518cba8c3d2612beb80"
+    },
+    {
+      "path": "assets/ca4d5ceb4e4bb0a6c9ce7d3f07510c7f709c964989c2572d5fe8839178946162/digipro-lms-05.svg",
+      "sha256": "ca4d5ceb4e4bb0a6c9ce7d3f07510c7f709c964989c2572d5fe8839178946162"
+    },
+    {
+      "path": "assets/e9becd3d5fe446f8c2c4d5255a9fd0ec1e1b2347b21a37ed1cc191f5a63734e7/course-search-01.svg",
+      "sha256": "e9becd3d5fe446f8c2c4d5255a9fd0ec1e1b2347b21a37ed1cc191f5a63734e7"
+    },
+    {
+      "path": "assets/ea89271a3ec8ebdfe712a0163f18444a49a723061c303d62c7db61e47460e3bb/rabbitmq-retry-flow.svg",
+      "sha256": "ea89271a3ec8ebdfe712a0163f18444a49a723061c303d62c7db61e47460e3bb"
+    },
+    {
+      "path": "assets/ed5a46c8b18490bd714e0316150d5a63fda8f65c69eafd69b9f830253c28218e/rollouts-01.svg",
+      "sha256": "ed5a46c8b18490bd714e0316150d5a63fda8f65c69eafd69b9f830253c28218e"
+    },
+    {
+      "path": "assets/efd03dbb194c153ff100072765e4c50f77d12205989611f7d30b275e6b089b89/digipro-lms-01.svg",
+      "sha256": "efd03dbb194c153ff100072765e4c50f77d12205989611f7d30b275e6b089b89"
+    },
+    {
+      "path": "assets/f3d58860303cf90c6ebfb6361da1a072100aab91ed48712fbb2bf3cb388a1f75/digipro-lms-06.svg",
+      "sha256": "f3d58860303cf90c6ebfb6361da1a072100aab91ed48712fbb2bf3cb388a1f75"
+    },
+    {
+      "path": "assets/fb2c371eee26f97bc269c2cbe358622cde0b0700fd3186b3e30a5207557aa5cb/microservices-01.svg",
+      "sha256": "fb2c371eee26f97bc269c2cbe358622cde0b0700fd3186b3e30a5207557aa5cb"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/articles/domain-boundaries-in-microservices.md",
+      "sha256": "9d1db0c2b15d27671326fe50463a0b3175a99eb12d955e80a7d0587c34b55198"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/articles/live-notifications-with-sse.md",
+      "sha256": "e0d271cd3a12c6ec3f10506d99bf2fd0648dc4bdca4d003cb58bf59a544ebead"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/articles/rabbitmq-worker-failures.md",
+      "sha256": "a583e0f6479a080726d72af39627f5a71186a2c1ade1ce6ad0a8c790545ac52a"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/articles/roles-and-permissions-in-digipro.md",
+      "sha256": "228fcfbe2c157410cf86de4758d84eb526b46a90e5d667d62bf698f351bb5280"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/content.json",
+      "sha256": "76ef2d065efccfee9ff4c0814ec5cfe2361ad66d13484bc3c2c71ed6053d94f4"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/containerized-rollouts.md",
+      "sha256": "a40b2260970a66d70dc8add3e9c48b1fa286ade9d1e00adaa61e9f35c31bef7e"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/course-search-service.md",
+      "sha256": "db0f13e1f817f3d9795eeba9e8b57d565c94380cc5cba195d0ade9846fd01feb"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/digipro-lms.md",
+      "sha256": "7a9935a84743999a989d2b92d4a43c5a9a58dd04023d870acb335f6b4bc7ad56"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/domain-oriented-microservices.md",
+      "sha256": "68d6d912c7718a4c35aebe5ae5e5658ffc3c811581f4487266c1c91a687f7034"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/lean-api-payloads.md",
+      "sha256": "f366431685ef8bd006b9bf1e5c7f87d3189fb74eddea62b73c262d81db1da4f7"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/rabbitmq-worker-reliability.md",
+      "sha256": "0f5cf5814207b4f6df46970d10dc06ce39934908368839d308986f4728a8e740"
+    },
+    {
+      "path": "releases/4e78d53089f3ec2321ce5aaab8553edcac149b78/projects/realtime-notifications.md",
+      "sha256": "0ea47341aa639ff59c2c188de24c7e144a43717645949083a6c6369959ccadfe"
+    }
+  ]
+}

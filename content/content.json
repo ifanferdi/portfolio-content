@@ -561,6 +561,15 @@
         "publishedAt": "2026-11-14",
         "projectSlugs": [],
         "sections": []
+      },
+      {
+        "slug": "making-search-results-easier-to-scan",
+        "title": "Making Search Results Easier to Scan",
+        "summary": "A few ways to help readers compare search results and find their next step.",
+        "categorySlug": "architecture",
+        "publishedAt": "2026-12-13",
+        "projectSlugs": [],
+        "sections": []
       }
     ]
   },

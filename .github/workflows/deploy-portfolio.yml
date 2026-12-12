@@ -27,6 +27,8 @@ jobs:
           revision=$(jq -er '.revision | select(type == "string" and test("^[a-f0-9]{40}$"))' release.json)
           manifest="releases/$revision/manifest.json"
           jq -e --arg revision "$revision" '.revision == $revision and .provenance == "published" and (.files | type == "array" and length > 0)' "$manifest" >/dev/null
+          jq -er '.files[] | if (.path | type == "string" and test("^(assets|releases)/[a-zA-Z0-9_./-]+$") and (split("/") | all(. != "." and . != ".." and . != ""))) and (.sha256 | type == "string" and test("^[a-f0-9]{64}$")) then "\(.sha256)  \(.path)" else error("Invalid manifest file entry") end' "$manifest" |
+            sha256sum --check --strict --quiet
           echo "revision=$revision" >> "$GITHUB_OUTPUT"
       - name: Wait for GitHub Pages
         env:

@@ -1,0 +1,317 @@
+{
+  "revision": "3846a46aa91990f481815605cb81f0b19f5ae9e7",
+  "provenance": "published",
+  "siteChecks": {
+    "category": "case-study",
+    "homeMedia": [
+      "assets/494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69/ifan-ferdiansyah.jpg",
+      "assets/9c7fc424a5275fef99f964c4be40ef68827d329515ce9ad17c76a7a009f3a5c7/proof-cv.pdf"
+    ]
+  },
+  "routes": [
+    "/",
+    "/blogs",
+    "/projects",
+    "/blogs/rabbitmq-worker-failures",
+    "/blogs/roles-and-permissions-in-digipro",
+    "/blogs/domain-boundaries-in-microservices",
+    "/blogs/live-notifications-with-sse",
+    "/projects/digipro-lms",
+    "/projects/domain-oriented-microservices",
+    "/projects/rabbitmq-worker-reliability",
+    "/projects/realtime-notifications",
+    "/projects/lean-api-payloads",
+    "/projects/containerized-rollouts",
+    "/projects/course-search-service"
+  ],
+  "files": [
+    {
+      "path": "assets/0137195fdec0e87687838f3361f213c31c9755610bac649658a12c86ad94cdf3/realtime-02.svg",
+      "sha256": "0137195fdec0e87687838f3361f213c31c9755610bac649658a12c86ad94cdf3"
+    },
+    {
+      "path": "assets/01b859717f16a50005e0073cc7f827104bcfeefaf996e4a3ddf9f4d4d2fb953b/bun.png",
+      "sha256": "01b859717f16a50005e0073cc7f827104bcfeefaf996e4a3ddf9f4d4d2fb953b"
+    },
+    {
+      "path": "assets/023630689a80f9b52787ecccef230f6f4c18a82b6c83770d36e98d47c9130273/kong.png",
+      "sha256": "023630689a80f9b52787ecccef230f6f4c18a82b6c83770d36e98d47c9130273"
+    },
+    {
+      "path": "assets/04786c2a1f96d2fe297b67a824e1329bd9ab4b68bff19f911ef9a2f0347981a4/microservices-02.svg",
+      "sha256": "04786c2a1f96d2fe297b67a824e1329bd9ab4b68bff19f911ef9a2f0347981a4"
+    },
+    {
+      "path": "assets/04acd6ed05cedd7c53ecc386719249510f418683d9149c25569f52ec01df0cac/nestjs.png",
+      "sha256": "04acd6ed05cedd7c53ecc386719249510f418683d9149c25569f52ec01df0cac"
+    },
+    {
+      "path": "assets/132ad3698708ade617197d972739a9340a777436cfc55c61a01dd461902b2047/go.png",
+      "sha256": "132ad3698708ade617197d972739a9340a777436cfc55c61a01dd461902b2047"
+    },
+    {
+      "path": "assets/17374876cd22cd4d2aa07c8d43726d51937e5ab0823e653c17685a9ee5dbf05e/digipro-lms-08.svg",
+      "sha256": "17374876cd22cd4d2aa07c8d43726d51937e5ab0823e653c17685a9ee5dbf05e"
+    },
+    {
+      "path": "assets/19de70781c5fbb7ad2c67966b018f053088cf701cc40c0ed323d0d97e6524397/digipro-lms-03.svg",
+      "sha256": "19de70781c5fbb7ad2c67966b018f053088cf701cc40c0ed323d0d97e6524397"
+    },
+    {
+      "path": "assets/1ba2fd00fa8ac7637693766b239f2405b9c6666363de47240fa19bb2f032ca56/digipro-lms-04.svg",
+      "sha256": "1ba2fd00fa8ac7637693766b239f2405b9c6666363de47240fa19bb2f032ca56"
+    },
+    {
+      "path": "assets/234599f80fb5095731bfe46cbe8774a681dac74c47b0a133804647c3fa23f98c/mongodb.png",
+      "sha256": "234599f80fb5095731bfe46cbe8774a681dac74c47b0a133804647c3fa23f98c"
+    },
+    {
+      "path": "assets/2620636a06e5b89014b08c1abcb67d700ffdc99679b2c1b93966ea29bac53c7a/php.png",
+      "sha256": "2620636a06e5b89014b08c1abcb67d700ffdc99679b2c1b93966ea29bac53c7a"
+    },
+    {
+      "path": "assets/28f969d19eba073a1612180007ba486f4a570e48911e2646cdaba08f1bf65b28/python.png",
+      "sha256": "28f969d19eba073a1612180007ba486f4a570e48911e2646cdaba08f1bf65b28"
+    },
+    {
+      "path": "assets/2aec62478ea31ecbabcb0a958e4b72046239373d492ccd880ecae98da3470a9f/git.png",
+      "sha256": "2aec62478ea31ecbabcb0a958e4b72046239373d492ccd880ecae98da3470a9f"
+    },
+    {
+      "path": "assets/2f558afa15f7f4263075a8ae454d3af2f90223730c54652e37d000ed0d96c515/digipro-lms-02.svg",
+      "sha256": "2f558afa15f7f4263075a8ae454d3af2f90223730c54652e37d000ed0d96c515"
+    },
+    {
+      "path": "assets/36755efa93e7fca931f83050f2cc8cd1a9a5de83008c4c23059f5adbce09675d/digipro-lms-07.svg",
+      "sha256": "36755efa93e7fca931f83050f2cc8cd1a9a5de83008c4c23059f5adbce09675d"
+    },
+    {
+      "path": "assets/3b48b7b0646193a6b77d7251f308e6ea0f5edd9c62b32530f9e8f5a09fb3f641/docker.png",
+      "sha256": "3b48b7b0646193a6b77d7251f308e6ea0f5edd9c62b32530f9e8f5a09fb3f641"
+    },
+    {
+      "path": "assets/3d38b688a6b97db0c794a85a805a31d7df99fbcc6f900656d8942d9766f9f806/sequelize.png",
+      "sha256": "3d38b688a6b97db0c794a85a805a31d7df99fbcc6f900656d8942d9766f9f806"
+    },
+    {
+      "path": "assets/3d84ade80f763b0f4e948c41431c01083358983d8e0a4955ea5f44526a19912e/mysql.png",
+      "sha256": "3d84ade80f763b0f4e948c41431c01083358983d8e0a4955ea5f44526a19912e"
+    },
+    {
+      "path": "assets/3f292c7a4785d0fcb2ffc8a1e62f4798e6f1219ab7867cbcf02e389255cafac8/grpc.png",
+      "sha256": "3f292c7a4785d0fcb2ffc8a1e62f4798e6f1219ab7867cbcf02e389255cafac8"
+    },
+    {
+      "path": "assets/3f38af5f9b64bf8d16413d326ee1f2f747e016277e20334f961fa246f2fb5cdb/opentelemetry.png",
+      "sha256": "3f38af5f9b64bf8d16413d326ee1f2f747e016277e20334f961fa246f2fb5cdb"
+    },
+    {
+      "path": "assets/494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69/ifan-ferdiansyah.jpg",
+      "sha256": "494027ea7728afc77da8cfa30fbb28f84eaef9c384461502f4207cf054c10a69"
+    },
+    {
+      "path": "assets/54d9f76a03238dd94c162ce350a1b5bc263ec6dc293e30b57b0dcc5d0ddedc02/javascript.png",
+      "sha256": "54d9f76a03238dd94c162ce350a1b5bc263ec6dc293e30b57b0dcc5d0ddedc02"
+    },
+    {
+      "path": "assets/55c994a56bf170407d1acb467a2196401b4dc49f2033636928d6bf5536427c51/react.png",
+      "sha256": "55c994a56bf170407d1acb467a2196401b4dc49f2033636928d6bf5536427c51"
+    },
+    {
+      "path": "assets/6a2cf3906302b5769d34d9739b5e8cc47df0e920dcf38bbe4d66b04b551bc0ab/realtime-01.svg",
+      "sha256": "6a2cf3906302b5769d34d9739b5e8cc47df0e920dcf38bbe4d66b04b551bc0ab"
+    },
+    {
+      "path": "assets/767c48aae42d3525fd113fa223ef95d4f29f818d9310be14e43a61d76f1a72d2/rabbitmq-01.svg",
+      "sha256": "767c48aae42d3525fd113fa223ef95d4f29f818d9310be14e43a61d76f1a72d2"
+    },
+    {
+      "path": "assets/78f0749e7217bc0443d5f4c7955eec7ca889a091d42f736b87eb093bfdf0ebfb/prisma.png",
+      "sha256": "78f0749e7217bc0443d5f4c7955eec7ca889a091d42f736b87eb093bfdf0ebfb"
+    },
+    {
+      "path": "assets/7901a3e3a7394bfca386269148762cbb73abf0e107e84262e7b9c6f4ea818927/laravel.png",
+      "sha256": "7901a3e3a7394bfca386269148762cbb73abf0e107e84262e7b9c6f4ea818927"
+    },
+    {
+      "path": "assets/7e09736ef9f2d3195a6677c7f85e469eda9bdbaf32c9817e849f237cda88c9e7/digipro-lms-09.svg",
+      "sha256": "7e09736ef9f2d3195a6677c7f85e469eda9bdbaf32c9817e849f237cda88c9e7"
+    },
+    {
+      "path": "assets/7f82364a00e27a02112881d9926ba1adcf663b13b0e95bd3eb5d76692903bd51/digipro-lms-11.svg",
+      "sha256": "7f82364a00e27a02112881d9926ba1adcf663b13b0e95bd3eb5d76692903bd51"
+    },
+    {
+      "path": "assets/8600d745ca6c283ce5fcbb932152bfb359f40b67a1fe653e61e0461cd3974546/react-hook-form.png",
+      "sha256": "8600d745ca6c283ce5fcbb932152bfb359f40b67a1fe653e61e0461cd3974546"
+    },
+    {
+      "path": "assets/86b6f115fda1621abb872f3678c820c76c333752954a065dae778cf8cd1806a3/course-search-02.svg",
+      "sha256": "86b6f115fda1621abb872f3678c820c76c333752954a065dae778cf8cd1806a3"
+    },
+    {
+      "path": "assets/902f4154b48aff3822a437926620d06cb2337ee2c58884b996e77118e04532c3/next-auth.png",
+      "sha256": "902f4154b48aff3822a437926620d06cb2337ee2c58884b996e77118e04532c3"
+    },
+    {
+      "path": "assets/95a17dc6e5f15e57be1eb03ee41c48c2336825d6e6c2a3c2df295b4a27786dea/typescript.png",
+      "sha256": "95a17dc6e5f15e57be1eb03ee41c48c2336825d6e6c2a3c2df295b4a27786dea"
+    },
+    {
+      "path": "assets/980d8122d651f3171905f096424b5b0b65d6bf9c1b17c58854093a1f718cd876/minio.png",
+      "sha256": "980d8122d651f3171905f096424b5b0b65d6bf9c1b17c58854093a1f718cd876"
+    },
+    {
+      "path": "assets/99e166036934e03624f3b77a057cc8e46a9a00f44d75f6d374e879acb47ed9cb/realtime-03.svg",
+      "sha256": "99e166036934e03624f3b77a057cc8e46a9a00f44d75f6d374e879acb47ed9cb"
+    },
+    {
+      "path": "assets/9c7fc424a5275fef99f964c4be40ef68827d329515ce9ad17c76a7a009f3a5c7/proof-cv.pdf",
+      "sha256": "9c7fc424a5275fef99f964c4be40ef68827d329515ce9ad17c76a7a009f3a5c7"
+    },
+    {
+      "path": "assets/9ca0f0b537fb6d937cff4cb68bdd58bcadadcd9639ede45178122aac701067f8/digipro-lms-10.svg",
+      "sha256": "9ca0f0b537fb6d937cff4cb68bdd58bcadadcd9639ede45178122aac701067f8"
+    },
+    {
+      "path": "assets/9df0df2361f4bf53d395c79414083fba328f4429a0090c228a35dbea52f21f3d/tanstack-query.png",
+      "sha256": "9df0df2361f4bf53d395c79414083fba328f4429a0090c228a35dbea52f21f3d"
+    },
+    {
+      "path": "assets/a197f8289f7f65d307dc3fcaf50d464671c7ddae318622544f41cd9bf7ece1e1/redis.png",
+      "sha256": "a197f8289f7f65d307dc3fcaf50d464671c7ddae318622544f41cd9bf7ece1e1"
+    },
+    {
+      "path": "assets/a379fb5fc0ab92abdcefb14c3e2228ac1a319548f157276a79640100d263992d/filament.png",
+      "sha256": "a379fb5fc0ab92abdcefb14c3e2228ac1a319548f157276a79640100d263992d"
+    },
+    {
+      "path": "assets/a7300cf452dd9f2905eebdca9ee74905c59f4dbd9c8b0b9a4671afd1d07ddd24/elasticsearch.png",
+      "sha256": "a7300cf452dd9f2905eebdca9ee74905c59f4dbd9c8b0b9a4671afd1d07ddd24"
+    },
+    {
+      "path": "assets/b21e7a56c0cddfc1e66acae8a33c0d54fa648bf2bc9889c33036d9a62da4fc0a/nodejs.png",
+      "sha256": "b21e7a56c0cddfc1e66acae8a33c0d54fa648bf2bc9889c33036d9a62da4fc0a"
+    },
+    {
+      "path": "assets/bc36bbb6e9943c2c5c90a4768a53ecfa97cb59dca3640e5d520530f1b47afce6/nextjs.png",
+      "sha256": "bc36bbb6e9943c2c5c90a4768a53ecfa97cb59dca3640e5d520530f1b47afce6"
+    },
+    {
+      "path": "assets/bced19ab98db7c3dd19ebad24769ae15dc22e08d50df6f2cb26509f6f278007d/zustand.png",
+      "sha256": "bced19ab98db7c3dd19ebad24769ae15dc22e08d50df6f2cb26509f6f278007d"
+    },
+    {
+      "path": "assets/ca4d5ceb4e4bb0a6c9ce7d3f07510c7f709c964989c2572d5fe8839178946162/digipro-lms-05.svg",
+      "sha256": "ca4d5ceb4e4bb0a6c9ce7d3f07510c7f709c964989c2572d5fe8839178946162"
+    },
+    {
+      "path": "assets/d9c624ec742938f92d6e901718c93c87f18ea6cb78fc0fe8302c4f0603bf8208/hono.png",
+      "sha256": "d9c624ec742938f92d6e901718c93c87f18ea6cb78fc0fe8302c4f0603bf8208"
+    },
+    {
+      "path": "assets/dc3de0733841bcf0e69d49e4c5fd5ff7e152bd410bb6c68313ef88ba0d2663a3/postgresql.png",
+      "sha256": "dc3de0733841bcf0e69d49e4c5fd5ff7e152bd410bb6c68313ef88ba0d2663a3"
+    },
+    {
+      "path": "assets/dd4d6cd25307f653b60d7bccdb25df8627cbf8da84a71af7e07e4d8babd11401/express.png",
+      "sha256": "dd4d6cd25307f653b60d7bccdb25df8627cbf8da84a71af7e07e4d8babd11401"
+    },
+    {
+      "path": "assets/e3c19cd8b90953258c5a640b069be3abb1cb4630a94b1b411c85bee7e333eca2/kafka.png",
+      "sha256": "e3c19cd8b90953258c5a640b069be3abb1cb4630a94b1b411c85bee7e333eca2"
+    },
+    {
+      "path": "assets/e73a75ee44acb0e9c280649ee2a08d0bfa32c73c002b73633a0bc2222dc13d74/sentry.png",
+      "sha256": "e73a75ee44acb0e9c280649ee2a08d0bfa32c73c002b73633a0bc2222dc13d74"
+    },
+    {
+      "path": "assets/e9becd3d5fe446f8c2c4d5255a9fd0ec1e1b2347b21a37ed1cc191f5a63734e7/course-search-01.svg",
+      "sha256": "e9becd3d5fe446f8c2c4d5255a9fd0ec1e1b2347b21a37ed1cc191f5a63734e7"
+    },
+    {
+      "path": "assets/ea89271a3ec8ebdfe712a0163f18444a49a723061c303d62c7db61e47460e3bb/rabbitmq-retry-flow.svg",
+      "sha256": "ea89271a3ec8ebdfe712a0163f18444a49a723061c303d62c7db61e47460e3bb"
+    },
+    {
+      "path": "assets/ed5a46c8b18490bd714e0316150d5a63fda8f65c69eafd69b9f830253c28218e/rollouts-01.svg",
+      "sha256": "ed5a46c8b18490bd714e0316150d5a63fda8f65c69eafd69b9f830253c28218e"
+    },
+    {
+      "path": "assets/efd03dbb194c153ff100072765e4c50f77d12205989611f7d30b275e6b089b89/digipro-lms-01.svg",
+      "sha256": "efd03dbb194c153ff100072765e4c50f77d12205989611f7d30b275e6b089b89"
+    },
+    {
+      "path": "assets/f3d58860303cf90c6ebfb6361da1a072100aab91ed48712fbb2bf3cb388a1f75/digipro-lms-06.svg",
+      "sha256": "f3d58860303cf90c6ebfb6361da1a072100aab91ed48712fbb2bf3cb388a1f75"
+    },
+    {
+      "path": "assets/f548a8b7ee728463a635d0b503beb2194ec46933d75c50b3b26cb635bcbfa4ed/rabbitmq.png",
+      "sha256": "f548a8b7ee728463a635d0b503beb2194ec46933d75c50b3b26cb635bcbfa4ed"
+    },
+    {
+      "path": "assets/fa09e033b07f2073acf76fd8b89ed300a085cb0dbdd2b9b4ae18f3219da1ecf1/go-fiber.png",
+      "sha256": "fa09e033b07f2073acf76fd8b89ed300a085cb0dbdd2b9b4ae18f3219da1ecf1"
+    },
+    {
+      "path": "assets/fb2c371eee26f97bc269c2cbe358622cde0b0700fd3186b3e30a5207557aa5cb/microservices-01.svg",
+      "sha256": "fb2c371eee26f97bc269c2cbe358622cde0b0700fd3186b3e30a5207557aa5cb"
+    },
+    {
+      "path": "assets/fd61213f9c7f58568d09374fb5e0d58dbbdbdf34086c76791a1e09c1d093c8fb/meilisearch.png",
+      "sha256": "fd61213f9c7f58568d09374fb5e0d58dbbdbdf34086c76791a1e09c1d093c8fb"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/articles/domain-boundaries-in-microservices.md",
+      "sha256": "9d1db0c2b15d27671326fe50463a0b3175a99eb12d955e80a7d0587c34b55198"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/articles/live-notifications-with-sse.md",
+      "sha256": "e0d271cd3a12c6ec3f10506d99bf2fd0648dc4bdca4d003cb58bf59a544ebead"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/articles/rabbitmq-worker-failures.md",
+      "sha256": "a583e0f6479a080726d72af39627f5a71186a2c1ade1ce6ad0a8c790545ac52a"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/articles/roles-and-permissions-in-digipro.md",
+      "sha256": "228fcfbe2c157410cf86de4758d84eb526b46a90e5d667d62bf698f351bb5280"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/build-content.json",
+      "sha256": "2c600b11bc447de3bc7a3968462563c35e30ac6afcf8e8586dba2ac536a4d969"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/content.json",
+      "sha256": "f9a444109f3b7bdc4d6e31a99c4d069f7a3ffe9872c33b5d77ddf7d07ac27066"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/containerized-rollouts.md",
+      "sha256": "a40b2260970a66d70dc8add3e9c48b1fa286ade9d1e00adaa61e9f35c31bef7e"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/course-search-service.md",
+      "sha256": "db0f13e1f817f3d9795eeba9e8b57d565c94380cc5cba195d0ade9846fd01feb"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/digipro-lms.md",
+      "sha256": "7a9935a84743999a989d2b92d4a43c5a9a58dd04023d870acb335f6b4bc7ad56"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/domain-oriented-microservices.md",
+      "sha256": "68d6d912c7718a4c35aebe5ae5e5658ffc3c811581f4487266c1c91a687f7034"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/lean-api-payloads.md",
+      "sha256": "f366431685ef8bd006b9bf1e5c7f87d3189fb74eddea62b73c262d81db1da4f7"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/rabbitmq-worker-reliability.md",
+      "sha256": "0f5cf5814207b4f6df46970d10dc06ce39934908368839d308986f4728a8e740"
+    },
+    {
+      "path": "releases/3846a46aa91990f481815605cb81f0b19f5ae9e7/projects/realtime-notifications.md",
+      "sha256": "0ea47341aa639ff59c2c188de24c7e144a43717645949083a6c6369959ccadfe"
+    }
+  ]
+}

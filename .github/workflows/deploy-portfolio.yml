@@ -42,8 +42,12 @@ jobs:
             fi
             sleep 15
           done
-          current=$(curl --fail --silent --show-error --max-time 20 \
-            https://api.github.com/repos/ifanferdi/portfolio-content/commits/main | jq -er .sha)
+          if ! main_ref=$(git ls-remote --exit-code \
+            https://github.com/ifanferdi/portfolio-content.git refs/heads/main); then
+            echo "::error::Could not read the current portfolio-content main ref."
+            exit 1
+          fi
+          read -r current _ <<< "$main_ref"
           if [[ "$current" != "$CONTENT_REVISION" ]]; then
             echo "A newer main commit exists. Its workflow will handle the release."
             exit 0

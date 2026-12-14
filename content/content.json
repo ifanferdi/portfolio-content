@@ -607,69 +607,12 @@
         "name": "Architecture"
       }
     ],
-    "featuredArticleSlugs": [
+    "articleSlugs": [
       "rabbitmq-worker-failures",
       "roles-and-permissions-in-digipro",
-      "domain-boundaries-in-microservices"
-    ],
-    "articles": [
-      {
-        "slug": "rabbitmq-worker-failures",
-        "title": "What happens when a RabbitMQ worker fails?",
-        "summary": "Using replicas and retries to keep background jobs moving.",
-        "categorySlug": "case-study",
-        "publishedAt": "2026-11-20",
-        "projectSlugs": [
-          "rabbitmq-worker-reliability"
-        ],
-        "sections": []
-      },
-      {
-        "slug": "roles-and-permissions-in-digipro",
-        "title": "Roles and permissions in Digipro LMS",
-        "summary": "How the LMS API separates access for admins, teachers, and students.",
-        "categorySlug": "business-logic",
-        "publishedAt": "2026-11-18",
-        "projectSlugs": [
-          "digipro-lms"
-        ],
-        "sections": []
-      },
-      {
-        "slug": "domain-boundaries-in-microservices",
-        "title": "Defining domain boundaries in microservices",
-        "summary": "How domain boundaries and data ownership shaped the backend services.",
-        "categorySlug": "architecture",
-        "publishedAt": "2026-11-16",
-        "projectSlugs": [],
-        "sections": []
-      },
-      {
-        "slug": "live-notifications-with-sse",
-        "title": "Sending live notifications with server-sent events",
-        "summary": "Pushing notification updates to open clients without repeated polling.",
-        "categorySlug": "architecture",
-        "publishedAt": "2026-11-14",
-        "projectSlugs": [],
-        "sections": []
-      },
-      {
-        "slug": "making-search-results-easier-to-scan",
-        "title": "Making Search Results Easier to Scan",
-        "summary": "A few ways to help readers compare search results and find their next step.",
-        "categorySlug": "architecture",
-        "publishedAt": "2026-12-13",
-        "projectSlugs": [],
-        "sections": []
-      }
+      "domain-boundaries-in-microservices",
+      "live-notifications-with-sse",
+      "making-search-results-easier-to-scan"
     ]
-  },
-  "homepageProjectSlugs": [
-    "digipro-lms",
-    "domain-oriented-microservices",
-    "rabbitmq-worker-reliability",
-    "realtime-notifications",
-    "lean-api-payloads",
-    "containerized-rollouts"
-  ]
+  }
 }

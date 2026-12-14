@@ -1,5 +1,5 @@
 ---
-{"slug":"domain-boundaries-in-microservices"}
+{"slug":"domain-boundaries-in-microservices","title":"Defining domain boundaries in microservices","summary":"How domain boundaries and data ownership shaped the backend services.","categorySlug":"architecture","publishedAt":"2026-11-16","projectSlugs":[]}
 ---
 ## Service and data ownership
 

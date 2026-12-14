@@ -1,5 +1,5 @@
 ---
-{"slug":"making-search-results-easier-to-scan"}
+{"slug":"making-search-results-easier-to-scan","title":"Making Search Results Easier to Scan","summary":"A few ways to help readers compare search results and find their next step.","categorySlug":"architecture","publishedAt":"2026-12-13","projectSlugs":[]}
 ---
 
 A search result has two jobs. It helps readers decide whether the item matches their query, and it gives them enough context to choose what to open next.

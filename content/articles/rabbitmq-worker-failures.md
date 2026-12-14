@@ -1,5 +1,5 @@
 ---
-{"slug":"rabbitmq-worker-failures"}
+{"slug":"rabbitmq-worker-failures","title":"What happens when a RabbitMQ worker fails?","summary":"Using replicas and retries to keep background jobs moving.","categorySlug":"case-study","publishedAt":"2026-11-20","projectSlugs":["rabbitmq-worker-reliability"]}
 ---
 ## Problem
 

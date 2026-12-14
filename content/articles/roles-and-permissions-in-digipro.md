@@ -1,5 +1,5 @@
 ---
-{"slug":"roles-and-permissions-in-digipro"}
+{"slug":"roles-and-permissions-in-digipro","title":"Roles and permissions in Digipro LMS","summary":"How the LMS API separates access for admins, teachers, and students.","categorySlug":"business-logic","publishedAt":"2026-11-18","projectSlugs":["digipro-lms"]}
 ---
 ## Access by role
 

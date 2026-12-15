@@ -40,12 +40,25 @@
       "startMonth": "2022-03",
       "endMonth": null,
       "contributions": [
-        "Designed microservices around business domains, defined which data each service owns, and built a shared service for roles and permissions.",
-        "Connected services through APIs and a message broker. Added worker replicas and retries, with logging for messages that still failed after three attempts.",
-        "Built live notifications, used caching to reduce repeat queries, and reduced the amount of data returned by default in API responses.",
-        "Deployed containerized services in online and offline environments. Coordinated developers, vendors, and stakeholders as the technical point of contact for Unity 3D, Big Data, and LMS projects."
+        "Designed and implemented domain-oriented microservices with Express.js and Domain-Driven Design (DDD), defining service boundaries and database ownership for each domain to support modularity and maintainability.",
+        "Developed a Role-Based Access Control (RBAC) service with dynamic permission management and multi-role support, providing consistent API authorization across microservices.",
+        "Implemented inter-service communication through RESTful APIs and gRPC for synchronous requests, alongside RabbitMQ for asynchronous, event-driven data synchronization.",
+        "Improved RabbitMQ message-processing reliability by scaling worker replicas and implementing retry handling with a Dead Letter Queue (DLQ), allowing up to three attempts before logging messages that continued to fail.",
+        "Developed real-time notifications and event-driven data synchronization using WebSocket and Server-Sent Events (SSE), eliminating the need for continuous client polling.",
+        "Configured and managed Kong API Gateway for API request routing, authentication, and access control across backend services.",
+        "Implemented Redis-based caching to reduce repeated database queries and database workload, improving backend response performance.",
+        "Optimized API data retrieval with Prisma by returning minimal default payloads and allowing clients to request approved relations on demand through a validate with query parameter, reducing unnecessary data retrieval.",
+        "Integrated Meilisearch for full-text search and MinIO as S3-compatible object storage to support search and media-file management across backend services.",
+        "Managed PostgreSQL and MySQL relational databases alongside MongoDB to support data requirements across backend services.",
+        "Containerized and deployed backend services with Docker in online and offline server environments, adapting deployment configurations to different infrastructure constraints.",
+        "Served as Technical PIC for Unity 3D, Big Data, and LMS projects, coordinating internal developers, external vendors, and business stakeholders to align technical implementation with project requirements."
       ],
       "technologyIds": [
+        "typescript",
+        "javascript",
+        "php",
+        "python",
+        "nodejs",
         "express",
         "grpc",
         "rabbitmq",
@@ -62,9 +75,10 @@
       "startMonth": "2025-12",
       "endMonth": "2026-02",
       "contributions": [
-        "Built APIs for courses, assignments, grading, and report cards. Defined API contracts with the frontend and design teams.",
-        "Implemented authentication and permissions for admins, teachers, and students.",
-        "Designed database schemas, set up file storage, and handled server deployment, domain configuration, and environment setup."
+        "Developed a web-based Learning Management System (LMS) supporting user authentication, course management, assignments, grading, and academic report cards.",
+        "Designed and implemented RESTful APIs using TypeScript and Express.js within a monorepo architecture, collaborating with frontend and UI/UX teams to define API contracts.",
+        "Implemented JWT authentication and multi-level Role-Based Access Control (RBAC) to secure endpoints for Admin, Teacher, and Student roles.",
+        "Designed PostgreSQL schemas, managed database operations, integrated MinIO for file storage, and handled server deployment, domain configuration, and environment setup"
       ],
       "technologyIds": [
         "typescript",

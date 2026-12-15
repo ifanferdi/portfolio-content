@@ -274,7 +274,7 @@
   ],
   "projects": [
     {
-      "slug": "retail-point-of-sale",
+      "slug": "pos-apps",
       "title": "POS Apps",
       "typeLabel": "Web Application",
       "summary": "A web-based point-of-sale application for cashiers and store managers. Cashiers can build carts, apply eligible promotions, accept cash or digital payments, and print receipts. Store managers can maintain the product catalog and review orders, payment breakdowns, and sales trends.",
@@ -303,52 +303,52 @@
       "repositoryUrl": "https://github.com/ifanferdi/POS-nextjs-express",
       "gallery": [
         {
-          "key": "files/projects/retail-point-of-sale-sign-in-01.webp",
+          "key": "files/projects/pos-apps-sign-in-01.webp",
           "alt": "POS sign-in form beside an illustrative sales chart and sample recent orders.",
           "caption": "The sign-in screen pairs the login form with a sample register overview."
         },
         {
-          "key": "files/projects/retail-point-of-sale-dashboard-01.webp",
+          "key": "files/projects/pos-apps-dashboard-01.webp",
           "alt": "Light dashboard with sales trends, order statuses, payments, and top products.",
           "caption": "The sales dashboard in light mode."
         },
         {
-          "key": "files/projects/retail-point-of-sale-cashier-01.webp",
+          "key": "files/projects/pos-apps-cashier-01.webp",
           "alt": "Product catalog alongside a cart containing five products and an estimated total.",
           "caption": "Cashiers can browse the catalog and review their cart before checkout."
         },
         {
-          "key": "files/projects/retail-point-of-sale-checkout-01.webp",
+          "key": "files/projects/pos-apps-checkout-01.webp",
           "alt": "Cash checkout dialog showing the order total, an amount tendered above the total, and the change due.",
           "caption": "The checkout preview calculates change before the cashier submits payment."
         },
         {
-          "key": "files/projects/retail-point-of-sale-receipt-01.webp",
+          "key": "files/projects/pos-apps-receipt-01.webp",
           "alt": "Receipt for a completed order showing purchased items and payment details.",
           "caption": "The receipt shows the items and payment breakdown for a completed sale."
         },
         {
-          "key": "files/projects/retail-point-of-sale-order-detail-01.webp",
+          "key": "files/projects/pos-apps-order-detail-01.webp",
           "alt": "Completed order detail showing purchased items and payment information.",
           "caption": "The back office keeps a record of the sale and its payment."
         },
         {
-          "key": "files/projects/retail-point-of-sale-products-01.webp",
+          "key": "files/projects/pos-apps-products-01.webp",
           "alt": "Product table with catalog entries and stock information.",
           "caption": "Store managers can review products and available stock."
         },
         {
-          "key": "files/projects/retail-point-of-sale-product-detail-01.webp",
+          "key": "files/projects/pos-apps-product-detail-01.webp",
           "alt": "Product detail page with an associated discount.",
           "caption": "The product detail shows the discount associated with the product."
         },
         {
-          "key": "files/projects/retail-point-of-sale-discounts-01.webp",
+          "key": "files/projects/pos-apps-discounts-01.webp",
           "alt": "Discount table with product promotions and their status.",
           "caption": "Store managers can review scheduled product discounts."
         },
         {
-          "key": "files/projects/retail-point-of-sale-dashboard-dark-01.webp",
+          "key": "files/projects/pos-apps-dashboard-dark-01.webp",
           "alt": "Dark dashboard with sales trends, order statuses, payments, and top products.",
           "caption": "The sales dashboard in dark mode."
         }

@@ -7,7 +7,7 @@
       "Backend Developer",
       "Fullstack Developer"
     ],
-    "hook": "A lot of my ideas start with “There’s got to be an easier way.”",
+    "hook": "A lot of my ideas start with \u201cThere\u2019s got to be an easier way.\u201d",
     "about": "I'm a software developer, and I've spent {experience} building the backend for web applications. Every app I work on starts with a problem someone is trying to solve. I like figuring out where people get stuck and what the app can do to make their work easier. Lately, I've been getting more hands-on with what people see and use on screen. I'm also trying out AI tools to see where they help me build and test ideas.",
     "portrait": {
       "key": "files/ifan-ferdiansyah.jpg",
@@ -284,9 +284,308 @@
       "name": "Zustand",
       "level": "basic",
       "iconUrl": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/zustand/zustand-original.svg"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "iconUrl": "https://cdn.simpleicons.org/openjdk/767676"
+    },
+    {
+      "id": "xml",
+      "name": "XML",
+      "iconUrl": "https://cdn.simpleicons.org/xml/767676"
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "iconUrl": "https://cdn.simpleicons.org/firebase/767676"
+    },
+    {
+      "id": "codeigniter",
+      "name": "CodeIgniter",
+      "iconUrl": "https://cdn.simpleicons.org/codeigniter/767676"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "iconUrl": "https://cdn.simpleicons.org/html5/767676"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "iconUrl": "https://cdn.simpleicons.org/css3/767676"
     }
   ],
   "projects": [
+    {
+      "slug": "arya-duta-bookstore",
+      "title": "Arya Duta Bookstore",
+      "typeLabel": "Android Application",
+      "summary": "Android-based Arya Duta bookstore application built with Java and Firebase Cloud Firestore, featuring separate access for employees (administrators) and customers (users).",
+      "overview": "An Android bookstore application for Arya Duta built with Java and XML layouts, backed by Firebase Cloud Firestore. It supports two role-based access levels: employees (administrators) to manage book inventory and orders, and customers (users) to browse and purchase books.",
+      "role": "Android Developer",
+      "contributions": [
+        "Built the Android application in Java with XML layouts.",
+        "Integrated Firebase Cloud Firestore for real-time book catalog and transaction data.",
+        "Implemented role-based access for employees (administrators) and customers (users)."
+      ],
+      "technologyIds": [
+        "java",
+        "xml",
+        "firebase"
+      ],
+      "publishedAt": "2022-06-01",
+      "demoUrl": "https://www.youtube.com/watch?v=s49qCnPFO1I&t=540s",
+      "repositoryUrl": "https://github.com/ifanferdi/Aplikasi-Toko-Buku-Arya-Duta-Android.git",
+      "gallery": [
+        {
+          "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-01.webp",
+          "alt": "Arya Duta Bookstore screenshot 1",
+          "caption": "Screenshot 1 of 5."
+        },
+        {
+          "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-02.webp",
+          "alt": "Arya Duta Bookstore screenshot 2",
+          "caption": "Screenshot 2 of 5."
+        },
+        {
+          "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-03.webp",
+          "alt": "Arya Duta Bookstore screenshot 3",
+          "caption": "Screenshot 3 of 5."
+        },
+        {
+          "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-04.webp",
+          "alt": "Arya Duta Bookstore screenshot 4",
+          "caption": "Screenshot 4 of 5."
+        },
+        {
+          "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-05.webp",
+          "alt": "Arya Duta Bookstore screenshot 5",
+          "caption": "Screenshot 5 of 5."
+        }
+      ]
+    },
+    {
+      "slug": "bookstore-app",
+      "title": "Bookstore App",
+      "typeLabel": "Desktop Application",
+      "summary": "Desktop-based bookstore application built on NetBeans IDE with Java and MySQL, featuring separate access for administrators and cashiers.",
+      "overview": "A desktop bookstore management and point-of-sale application built in Java using NetBeans IDE and a MySQL database. It provides two access levels: administrator for managing inventory and reports, and user (cashier) for handling sales transactions.",
+      "role": "Desktop Application Developer",
+      "contributions": [
+        "Developed the Java desktop application in NetBeans IDE.",
+        "Designed and connected the MySQL database for books, users, and transactions.",
+        "Implemented administrator and cashier access roles."
+      ],
+      "technologyIds": [
+        "java",
+        "mysql"
+      ],
+      "publishedAt": "2022-05-01",
+      "demoUrl": "https://youtu.be/a9rywFhiXVo?si=sYC60oj9kKFhnejh",
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/bookstore-app/bookstore-app-01.webp",
+          "alt": "Bookstore App screenshot 1",
+          "caption": "Screenshot 1 of 5."
+        },
+        {
+          "key": "files/projects/bookstore-app/bookstore-app-02.webp",
+          "alt": "Bookstore App screenshot 2",
+          "caption": "Screenshot 2 of 5."
+        },
+        {
+          "key": "files/projects/bookstore-app/bookstore-app-03.webp",
+          "alt": "Bookstore App screenshot 3",
+          "caption": "Screenshot 3 of 5."
+        },
+        {
+          "key": "files/projects/bookstore-app/bookstore-app-04.webp",
+          "alt": "Bookstore App screenshot 4",
+          "caption": "Screenshot 4 of 5."
+        },
+        {
+          "key": "files/projects/bookstore-app/bookstore-app-05.webp",
+          "alt": "Bookstore App screenshot 5",
+          "caption": "Screenshot 5 of 5."
+        }
+      ]
+    },
+    {
+      "slug": "login-and-menu-management-system",
+      "title": "Login and Menu Management System",
+      "typeLabel": "Web Application",
+      "summary": "Login and menu management system built with CodeIgniter, MySQL, and Bootstrap.",
+      "overview": "A web-based authentication and role-based menu management system built with CodeIgniter, MySQL, and Bootstrap, allowing administrators to manage user access and dynamic navigation menus.",
+      "role": "Web Developer",
+      "contributions": [
+        "Implemented user authentication and session handling in CodeIgniter.",
+        "Built dynamic menu and role-based access management backed by MySQL.",
+        "Styled the interface using Bootstrap and HTML."
+      ],
+      "technologyIds": [
+        "html",
+        "php",
+        "codeigniter",
+        "mysql"
+      ],
+      "publishedAt": "2022-04-01",
+      "demoUrl": null,
+      "repositoryUrl": "https://github.com/ifanferdi/Sistem-Login-dan-Menu-Management",
+      "gallery": [
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-01.webp",
+          "alt": "Login And Menu Management System screenshot 1",
+          "caption": "Screenshot 1 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-02.webp",
+          "alt": "Login And Menu Management System screenshot 2",
+          "caption": "Screenshot 2 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-03.webp",
+          "alt": "Login And Menu Management System screenshot 3",
+          "caption": "Screenshot 3 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-04.webp",
+          "alt": "Login And Menu Management System screenshot 4",
+          "caption": "Screenshot 4 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-05.webp",
+          "alt": "Login And Menu Management System screenshot 5",
+          "caption": "Screenshot 5 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-06.webp",
+          "alt": "Login And Menu Management System screenshot 6",
+          "caption": "Screenshot 6 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-07.webp",
+          "alt": "Login And Menu Management System screenshot 7",
+          "caption": "Screenshot 7 of 8."
+        },
+        {
+          "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-08.webp",
+          "alt": "Login And Menu Management System screenshot 8",
+          "caption": "Screenshot 8 of 8."
+        }
+      ]
+    },
+    {
+      "slug": "question-and-answer-forum-interface",
+      "title": "Question and Answer Forum Interface",
+      "typeLabel": "Web Interface",
+      "summary": "Question and answer forum web interface made with HTML and CSS.",
+      "overview": "A static front-end web interface for a question-and-answer forum built with semantic HTML and custom CSS.",
+      "role": "Front-end Developer",
+      "contributions": [
+        "Designed and structured the forum layout using HTML.",
+        "Styled question threads, navigation, and responsive components with CSS."
+      ],
+      "technologyIds": [
+        "html",
+        "css"
+      ],
+      "publishedAt": "2022-03-01",
+      "demoUrl": "https://ifanferdi.github.io/Interface-Forum-Tanya-Jawab/",
+      "repositoryUrl": "https://github.com/ifanferdi/Interface-Forum-Tanya-Jawab",
+      "gallery": [
+        {
+          "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-01.webp",
+          "alt": "Question And Answer Forum Interface screenshot 1",
+          "caption": "Screenshot 1 of 5."
+        },
+        {
+          "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-02.webp",
+          "alt": "Question And Answer Forum Interface screenshot 2",
+          "caption": "Screenshot 2 of 5."
+        },
+        {
+          "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-03.webp",
+          "alt": "Question And Answer Forum Interface screenshot 3",
+          "caption": "Screenshot 3 of 5."
+        },
+        {
+          "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-04.webp",
+          "alt": "Question And Answer Forum Interface screenshot 4",
+          "caption": "Screenshot 4 of 5."
+        },
+        {
+          "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-05.webp",
+          "alt": "Question And Answer Forum Interface screenshot 5",
+          "caption": "Screenshot 5 of 5."
+        }
+      ]
+    },
+    {
+      "slug": "basic-laravel-crud",
+      "title": "Basic Laravel CRUD",
+      "typeLabel": "Web Application",
+      "summary": "Laravel CRUD base built with Laravel, MySQL database, and Bootstrap.",
+      "overview": "A foundational Create, Read, Update, and Delete (CRUD) web application built with Laravel, MySQL, and Bootstrap.",
+      "role": "Web Developer",
+      "contributions": [
+        "Implemented CRUD routes, controllers, and Eloquent models in Laravel.",
+        "Configured MySQL database migrations and styled views with Bootstrap."
+      ],
+      "technologyIds": [
+        "html",
+        "php",
+        "laravel",
+        "mysql"
+      ],
+      "publishedAt": "2022-02-01",
+      "demoUrl": null,
+      "repositoryUrl": "https://github.com/ifanferdi/Basic-Laravel-CRUD",
+      "gallery": [
+        {
+          "key": "files/projects/basic-laravel-crud/basic-laravel-crud-01.webp",
+          "alt": "Basic Laravel Crud screenshot 1",
+          "caption": "Screenshot 1 of 3."
+        },
+        {
+          "key": "files/projects/basic-laravel-crud/basic-laravel-crud-02.webp",
+          "alt": "Basic Laravel Crud screenshot 2",
+          "caption": "Screenshot 2 of 3."
+        },
+        {
+          "key": "files/projects/basic-laravel-crud/basic-laravel-crud-03.webp",
+          "alt": "Basic Laravel Crud screenshot 3",
+          "caption": "Screenshot 3 of 3."
+        }
+      ]
+    },
+    {
+      "slug": "kalkulator-android",
+      "title": "Kalkulator (Android)",
+      "typeLabel": "Android Application",
+      "summary": "Android-based calculator application created using the mXparser library.",
+      "overview": "An Android calculator application built with Java and XML that evaluates mathematical expressions using the mXparser library.",
+      "role": "Android Developer",
+      "contributions": [
+        "Designed the calculator UI in XML.",
+        "Integrated the mXparser library in Java to parse and evaluate expressions."
+      ],
+      "technologyIds": [
+        "xml",
+        "java"
+      ],
+      "publishedAt": "2022-01-01",
+      "demoUrl": null,
+      "repositoryUrl": "https://github.com/ifanferdi/Calculator-Android",
+      "gallery": [
+        {
+          "key": "files/projects/kalkulator-android/kalkulator-android-01.png",
+          "alt": "Kalkulator Android application screenshot",
+          "caption": "Main screen of the Android calculator app."
+        }
+      ]
+    },
     {
       "slug": "pos-apps",
       "title": "POS Apps",
@@ -317,52 +616,52 @@
       "repositoryUrl": "https://github.com/ifanferdi/POS-nextjs-express",
       "gallery": [
         {
-          "key": "files/projects/pos-apps-sign-in-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-sign-in-01.webp",
           "alt": "POS sign-in form beside an illustrative sales chart and sample recent orders.",
           "caption": "The sign-in screen pairs the login form with a sample register overview."
         },
         {
-          "key": "files/projects/pos-apps-dashboard-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-dashboard-01.webp",
           "alt": "Light dashboard with sales trends, order statuses, payments, and top products.",
           "caption": "The sales dashboard in light mode."
         },
         {
-          "key": "files/projects/pos-apps-cashier-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-cashier-01.webp",
           "alt": "Product catalog alongside a cart containing five products and an estimated total.",
           "caption": "Cashiers can browse the catalog and review their cart before checkout."
         },
         {
-          "key": "files/projects/pos-apps-checkout-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-checkout-01.webp",
           "alt": "Cash checkout dialog showing the order total, an amount tendered above the total, and the change due.",
           "caption": "The checkout preview calculates change before the cashier submits payment."
         },
         {
-          "key": "files/projects/pos-apps-receipt-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-receipt-01.webp",
           "alt": "Receipt for a completed order showing purchased items and payment details.",
           "caption": "The receipt shows the items and payment breakdown for a completed sale."
         },
         {
-          "key": "files/projects/pos-apps-order-detail-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-order-detail-01.webp",
           "alt": "Completed order detail showing purchased items and payment information.",
           "caption": "The back office keeps a record of the sale and its payment."
         },
         {
-          "key": "files/projects/pos-apps-products-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-products-01.webp",
           "alt": "Product table with catalog entries and stock information.",
           "caption": "Store managers can review products and available stock."
         },
         {
-          "key": "files/projects/pos-apps-product-detail-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-product-detail-01.webp",
           "alt": "Product detail page with an associated discount.",
           "caption": "The product detail shows the discount associated with the product."
         },
         {
-          "key": "files/projects/pos-apps-discounts-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-discounts-01.webp",
           "alt": "Discount table with product promotions and their status.",
           "caption": "Store managers can review scheduled product discounts."
         },
         {
-          "key": "files/projects/pos-apps-dashboard-dark-01.webp",
+          "key": "files/projects/pos-apps/pos-apps-dashboard-dark-01.webp",
           "alt": "Dark dashboard with sales trends, order statuses, payments, and top products.",
           "caption": "The sales dashboard in dark mode."
         }

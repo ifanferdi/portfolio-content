@@ -92,7 +92,7 @@
     {
       "id": "tailwindcss",
       "name": "Tailwind CSS",
-      "iconUrl": "https://cdn.simpleicons.org/tailwindcss/767676"
+      "iconUrl": "https://cdn.simpleicons.org/tailwindcss"
     },
     {
       "id": "midtrans",
@@ -102,64 +102,64 @@
     {
       "id": "typescript",
       "name": "TypeScript",
-      "iconUrl": "https://cdn.simpleicons.org/typescript/767676"
+      "iconUrl": "https://cdn.simpleicons.org/typescript"
     },
     {
       "id": "javascript",
       "name": "JavaScript",
-      "iconUrl": "https://cdn.simpleicons.org/javascript/767676"
+      "iconUrl": "https://cdn.simpleicons.org/javascript"
     },
     {
       "id": "php",
       "name": "PHP",
-      "iconUrl": "https://cdn.simpleicons.org/php/767676"
+      "iconUrl": "https://cdn.simpleicons.org/php"
     },
     {
       "id": "python",
       "name": "Python",
-      "iconUrl": "https://cdn.simpleicons.org/python/767676"
+      "iconUrl": "https://cdn.simpleicons.org/python"
     },
     {
       "id": "go",
       "name": "Go",
       "level": "basic",
-      "iconUrl": "https://cdn.simpleicons.org/go/767676"
+      "iconUrl": "https://cdn.simpleicons.org/go"
     },
     {
       "id": "nodejs",
       "name": "Node.js",
-      "iconUrl": "https://cdn.simpleicons.org/nodedotjs/767676"
+      "iconUrl": "https://cdn.simpleicons.org/nodedotjs"
     },
     {
       "id": "bun",
       "name": "Bun",
-      "iconUrl": "https://cdn.simpleicons.org/bun/767676"
+      "iconUrl": "https://cdn.simpleicons.org/bun"
     },
     {
       "id": "express",
       "name": "Express.js",
-      "iconUrl": "https://cdn.simpleicons.org/express/767676"
+      "iconUrl": "https://cdn.simpleicons.org/express"
     },
     {
       "id": "hono",
       "name": "Hono",
-      "iconUrl": "https://cdn.simpleicons.org/hono/767676"
+      "iconUrl": "https://cdn.simpleicons.org/hono"
     },
     {
       "id": "laravel",
       "name": "Laravel",
-      "iconUrl": "https://cdn.simpleicons.org/laravel/767676"
+      "iconUrl": "https://cdn.simpleicons.org/laravel"
     },
     {
       "id": "filament",
       "name": "Filament",
-      "iconUrl": "https://cdn.simpleicons.org/filament/767676"
+      "iconUrl": "https://cdn.simpleicons.org/filament"
     },
     {
       "id": "nestjs",
       "name": "NestJS",
       "level": "basic",
-      "iconUrl": "https://cdn.simpleicons.org/nestjs/767676"
+      "iconUrl": "https://cdn.simpleicons.org/nestjs"
     },
     {
       "id": "go-fiber",
@@ -170,27 +170,27 @@
     {
       "id": "postgresql",
       "name": "PostgreSQL",
-      "iconUrl": "https://cdn.simpleicons.org/postgresql/767676"
+      "iconUrl": "https://cdn.simpleicons.org/postgresql"
     },
     {
       "id": "mysql",
       "name": "MySQL",
-      "iconUrl": "https://cdn.simpleicons.org/mysql/767676"
+      "iconUrl": "https://cdn.simpleicons.org/mysql"
     },
     {
       "id": "mongodb",
       "name": "MongoDB",
-      "iconUrl": "https://cdn.simpleicons.org/mongodb/767676"
+      "iconUrl": "https://cdn.simpleicons.org/mongodb"
     },
     {
       "id": "prisma",
       "name": "Prisma",
-      "iconUrl": "https://cdn.simpleicons.org/prisma/767676"
+      "iconUrl": "https://cdn.simpleicons.org/prisma"
     },
     {
       "id": "sequelize",
       "name": "Sequelize",
-      "iconUrl": "https://cdn.simpleicons.org/sequelize/767676"
+      "iconUrl": "https://cdn.simpleicons.org/sequelize"
     },
     {
       "id": "grpc",
@@ -200,69 +200,69 @@
     {
       "id": "rabbitmq",
       "name": "RabbitMQ",
-      "iconUrl": "https://cdn.simpleicons.org/rabbitmq/767676"
+      "iconUrl": "https://cdn.simpleicons.org/rabbitmq"
     },
     {
       "id": "redis",
       "name": "Redis",
-      "iconUrl": "https://cdn.simpleicons.org/redis/767676"
+      "iconUrl": "https://cdn.simpleicons.org/redis"
     },
     {
       "id": "kafka",
       "name": "Kafka",
       "level": "basic",
-      "iconUrl": "https://cdn.simpleicons.org/apachekafka/767676"
+      "iconUrl": "https://cdn.simpleicons.org/apachekafka"
     },
     {
       "id": "git",
       "name": "Git",
-      "iconUrl": "https://cdn.simpleicons.org/git/767676"
+      "iconUrl": "https://cdn.simpleicons.org/git"
     },
     {
       "id": "docker",
       "name": "Docker",
-      "iconUrl": "https://cdn.simpleicons.org/docker/767676"
+      "iconUrl": "https://cdn.simpleicons.org/docker"
     },
     {
       "id": "kong",
       "name": "Kong API Gateway",
-      "iconUrl": "https://cdn.simpleicons.org/kong/767676"
+      "iconUrl": "https://cdn.simpleicons.org/kong"
     },
     {
       "id": "minio",
       "name": "MinIO",
-      "iconUrl": "https://cdn.simpleicons.org/minio/767676"
+      "iconUrl": "https://cdn.simpleicons.org/minio"
     },
     {
       "id": "meilisearch",
       "name": "Meilisearch",
-      "iconUrl": "https://cdn.simpleicons.org/meilisearch/767676"
+      "iconUrl": "https://cdn.simpleicons.org/meilisearch"
     },
     {
       "id": "elasticsearch",
       "name": "Elasticsearch",
       "level": "basic",
-      "iconUrl": "https://cdn.simpleicons.org/elasticsearch/767676"
+      "iconUrl": "https://cdn.simpleicons.org/elasticsearch"
     },
     {
       "id": "sentry",
       "name": "Sentry",
-      "iconUrl": "https://cdn.simpleicons.org/sentry/767676"
+      "iconUrl": "https://cdn.simpleicons.org/sentry"
     },
     {
       "id": "opentelemetry",
       "name": "OpenTelemetry",
-      "iconUrl": "https://cdn.simpleicons.org/opentelemetry/767676"
+      "iconUrl": "https://cdn.simpleicons.org/opentelemetry"
     },
     {
       "id": "react",
       "name": "React.js",
-      "iconUrl": "https://cdn.simpleicons.org/react/767676"
+      "iconUrl": "https://cdn.simpleicons.org/react"
     },
     {
       "id": "nextjs",
       "name": "Next.js",
-      "iconUrl": "https://cdn.simpleicons.org/nextdotjs/767676"
+      "iconUrl": "https://cdn.simpleicons.org/nextdotjs"
     },
     {
       "id": "next-auth",
@@ -272,12 +272,12 @@
     {
       "id": "react-hook-form",
       "name": "React Hook Form",
-      "iconUrl": "https://cdn.simpleicons.org/reacthookform/767676"
+      "iconUrl": "https://cdn.simpleicons.org/reacthookform"
     },
     {
       "id": "tanstack-query",
       "name": "TanStack Query",
-      "iconUrl": "https://cdn.simpleicons.org/reactquery/767676"
+      "iconUrl": "https://cdn.simpleicons.org/reactquery"
     },
     {
       "id": "zustand",
@@ -288,32 +288,32 @@
     {
       "id": "java",
       "name": "Java",
-      "iconUrl": "https://cdn.simpleicons.org/openjdk/767676"
+      "iconUrl": "https://cdn.simpleicons.org/openjdk"
     },
     {
       "id": "xml",
       "name": "XML",
-      "iconUrl": "https://cdn.simpleicons.org/xml/767676"
+      "iconUrl": "https://cdn.simpleicons.org/xml"
     },
     {
       "id": "firebase",
       "name": "Firebase",
-      "iconUrl": "https://cdn.simpleicons.org/firebase/767676"
+      "iconUrl": "https://cdn.simpleicons.org/firebase"
     },
     {
       "id": "codeigniter",
       "name": "CodeIgniter",
-      "iconUrl": "https://cdn.simpleicons.org/codeigniter/767676"
+      "iconUrl": "https://cdn.simpleicons.org/codeigniter"
     },
     {
       "id": "html",
       "name": "HTML",
-      "iconUrl": "https://cdn.simpleicons.org/html5/767676"
+      "iconUrl": "https://cdn.simpleicons.org/html5"
     },
     {
       "id": "css",
       "name": "CSS",
-      "iconUrl": "https://cdn.simpleicons.org/css3/767676"
+      "iconUrl": "https://cdn.simpleicons.org/css"
     }
   ],
   "projects": [

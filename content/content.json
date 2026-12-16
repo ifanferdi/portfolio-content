@@ -88,6 +88,40 @@
       ]
     }
   ],
+  "skills": [
+    {
+      "name": "API Design & Integration",
+      "description": "Designing REST APIs and integrating services with gRPC."
+    },
+    {
+      "name": "Domain-Driven Design & Microservices",
+      "description": "Defining service boundaries and data ownership around business domains."
+    },
+    {
+      "name": "Relational Database Design",
+      "description": "Designing database schemas and working with PostgreSQL and MySQL."
+    },
+    {
+      "name": "Event-Driven Systems & Messaging",
+      "description": "Building asynchronous workflows with RabbitMQ, retries, and dead-letter queues."
+    },
+    {
+      "name": "Authentication & Authorization",
+      "description": "Implementing JWT authentication and role-based access control."
+    },
+    {
+      "name": "Backend Performance & Reliability",
+      "description": "Using caching and targeted data retrieval, and handling message failures."
+    },
+    {
+      "name": "Real-Time Communication",
+      "description": "Delivering live updates with WebSocket and Server-Sent Events."
+    },
+    {
+      "name": "Containerization & Deployment",
+      "description": "Deploying containerized services with Docker in online and offline environments."
+    }
+  ],
   "technologies": [
     {
       "id": "typescript",
@@ -314,6 +348,70 @@
       "id": "opentelemetry",
       "name": "OpenTelemetry",
       "iconUrl": "https://cdn.simpleicons.org/opentelemetry"
+    }
+  ],
+  "technologyGroups": [
+    {
+      "name": "Languages",
+      "technologyIds": ["typescript", "javascript", "php", "go", "python"]
+    },
+    {
+      "name": "Backend Runtimes & Frameworks",
+      "technologyIds": [
+        "nodejs",
+        "bun",
+        "express",
+        "hono",
+        "nestjs",
+        "laravel",
+        "filament",
+        "go-fiber"
+      ]
+    },
+    {
+      "name": "Database & ORM",
+      "technologyIds": ["postgresql", "mysql", "mongodb", "prisma", "sequelize"]
+    },
+    {
+      "name": "Frontend Frameworks & Libraries",
+      "technologyIds": [
+        "react",
+        "nextjs",
+        "next-auth",
+        "react-hook-form",
+        "tanstack-query",
+        "zustand"
+      ]
+    },
+    {
+      "name": "Messaging & Protocols",
+      "technologyIds": ["redis", "grpc", "rabbitmq", "kafka"]
+    },
+    {
+      "name": "Dev Tools",
+      "technologyIds": [
+        "elasticsearch",
+        "meilisearch",
+        "git",
+        "docker",
+        "kong",
+        "minio",
+        "sentry",
+        "opentelemetry"
+      ]
+    },
+    {
+      "name": "Other",
+      "technologyIds": [
+        "tailwindcss",
+        "codeigniter",
+        "java",
+        "html",
+        "css",
+        "xml",
+        "firebase",
+        "midtrans"
+      ]
     }
   ],
   "projects": [

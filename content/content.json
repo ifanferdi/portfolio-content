@@ -285,7 +285,7 @@
     {
       "id": "grpc",
       "name": "gRPC",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/grpc/default.svg"
+      "iconUrl": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/grpc/grpc-original.svg"
     },
     {
       "id": "rabbitmq",

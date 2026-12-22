@@ -124,6 +124,11 @@
   ],
   "technologies": [
     {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "iconUrl": "https://cdn.simpleicons.org/ffmpeg"
+    },
+    {
       "id": "typescript",
       "name": "TypeScript",
       "iconUrl": "https://cdn.simpleicons.org/typescript"
@@ -403,6 +408,7 @@
     {
       "name": "Other",
       "technologyIds": [
+        "ffmpeg",
         "tailwindcss",
         "codeigniter",
         "java",
@@ -488,6 +494,71 @@
           "key": "files/projects/pos-apps/pos-apps-dashboard-dark-01.webp",
           "alt": "Dark dashboard with sales trends, order statuses, payments, and top products.",
           "caption": "The sales dashboard in dark mode."
+        }
+      ]
+    },
+    {
+      "slug": "video-apps",
+      "title": "Video Apps",
+      "typeLabel": "Web Application",
+      "summary": "A web app for uploading, transcoding, and streaming videos. Anyone can browse and watch videos in the collection, while uploading and deleting are locked behind an access key. Uploaded files are converted into multi-resolution HLS streams with live progress updates on screen.",
+      "overview": "Video Apps lets you upload a video, pick a cover image, and stream it in the browser without waiting on a single heavy file. Anyone opening the app can search the collection, filter by processing status, and watch ready videos. Uploads and deletions stay locked behind an access key so random visitors cannot change the library.\n\nWhen you upload a video (MP4, WebM, QuickTime, or Matroska), the browser requests a presigned URL and sends the file straight to S3-compatible storage, keeping large uploads off the API server. From there, a BullMQ worker picks up the job and runs FFmpeg to transcode the video into HLS streams across multiple resolutions up to the source quality. While it runs, Redis Pub/Sub and Server-Sent Events send progress percentages straight to the video card in real time.\n\nPlayback runs on Video.js. It adjusts quality automatically based on your connection, or you can pick a resolution yourself (such as 144p up to 1080p, depending on the source), change playback speed, or use picture-in-picture.",
+      "role": "Full-stack Developer",
+      "contributions": [
+        "Built the video collection, search, status filtering, and upload flow in Next.js, React, and TanStack Query.",
+        "Set up direct video and cover image uploads using S3 presigned URLs.",
+        "Built the Express and Bun backend with Prisma and PostgreSQL to track video metadata and processing states.",
+        "Created the FFmpeg and BullMQ worker pipeline to transcode uploaded videos into multi-resolution HLS streams.",
+        "Added live transcoding progress updates using Redis Pub/Sub and Server-Sent Events.",
+        "Integrated Video.js with adaptive HLS playback, manual quality switching, speed controls, and picture-in-picture.",
+        "Added access key protection to lock uploads and deletions while keeping video playback public."
+      ],
+      "technologyIds": [
+        "ffmpeg",
+        "typescript",
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "tanstack-query",
+        "bun",
+        "express",
+        "prisma",
+        "postgresql",
+        "redis"
+      ],
+      "publishedAt": "2026-12-22",
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/projects/video-apps/video-apps-collection-01.webp",
+          "alt": "Video collection page showing four transcoded videos with resolution badges, search bar, status filter, and upload controls.",
+          "caption": "The main video collection with search, status filtering, and quick playback."
+        },
+        {
+          "key": "files/projects/video-apps/video-apps-transcoding-01.webp",
+          "alt": "Video collection page showing one video actively transcoding at 13% progress alongside ready-to-play videos.",
+          "caption": "Cards show live transcoding progress while FFmpeg processes the video in the background."
+        },
+        {
+          "key": "files/projects/video-apps/video-apps-player-01.webp",
+          "alt": "Video.js player modal playing winter.mp4 with the HLS quality menu open from 144p to 1080p and Auto.",
+          "caption": "The HLS player automatically adapts to connection speed and lets viewers switch resolutions manually."
+        },
+        {
+          "key": "files/projects/video-apps/video-apps-upload-01.webp",
+          "alt": "Upload video modal with a drag-and-drop area accepting MP4, WebM, QuickTime, and Matroska files.",
+          "caption": "Users can drop a video file and choose a cover image before uploading."
+        },
+        {
+          "key": "files/projects/video-apps/video-apps-thumbnail-picker-01.webp",
+          "alt": "Upload video modal showing a penguin frame preview and a slider at 03:28 of 12:03 to choose the cover thumbnail.",
+          "caption": "Before uploading, users can scrub through the video to pick a cover thumbnail."
+        },
+        {
+          "key": "files/projects/video-apps/video-apps-upload-progress-01.webp",
+          "alt": "Upload video modal showing direct file upload progress at 22% with a note that server transcoding runs afterward.",
+          "caption": "The modal tracks direct upload progress before handing off transcoding to the server."
         }
       ]
     },

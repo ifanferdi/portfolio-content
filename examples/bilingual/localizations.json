@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "migration": "legacy",
+  "entries": [
+    {
+      "kind": "project",
+      "id": "id-only-project",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Proyek contoh",
+            "summary": "Ringkasan contoh",
+            "overview": "Gambaran proyek",
+            "role": "Pengembang",
+            "contributions": [
+              "Membangun aplikasi"
+            ],
+            "typeLabel": "Aplikasi web",
+            "media": {}
+          }
+        },
+        "en": {
+          "status": "draft",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "withdrawn-project",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Contoh",
+            "typeLabel": "Aplikasi web",
+            "summary": "Ringkasan",
+            "overview": "Gambaran",
+            "role": "Pengembang",
+            "contributions": [
+              "Membuat aplikasi"
+            ],
+            "media": {}
+          }
+        },
+        "en": {
+          "status": "withdrawn",
+          "fields": {}
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "id": "shared-story",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Cerita bersama",
+            "summary": "Ringkasan cerita",
+            "media": {}
+          }
+        },
+        "en": {
+          "status": "ready",
+          "fields": {
+            "title": "Shared story",
+            "summary": "Story summary",
+            "media": {}
+          }
+        }
+      }
+    },
+    {
+      "kind": "category",
+      "id": "engineering",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Rekayasa"
+          }
+        },
+        "en": {
+          "status": "ready",
+          "fields": {
+            "name": "Engineering"
+          }
+        }
+      }
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "roles": [
+              "Pengembang"
+            ]
+          }
+        }
+      },
+      "section": "roles"
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "hook": "Halo dunia"
+          }
+        }
+      },
+      "section": "hook"
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "about": "Saya pengembang perangkat lunak."
+          }
+        }
+      },
+      "section": "about"
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "media": {
+              "files/portrait.png": {
+                "alt": "Potret contoh",
+                "caption": ""
+              }
+            }
+          }
+        }
+      },
+      "section": "portrait"
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "resume": {
+              "key": "files/resume.pdf",
+              "mediaType": "application/pdf",
+              "language": "id"
+            }
+          }
+        }
+      },
+      "section": "resume"
+    },
+    {
+      "kind": "contact",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "heading": "Hubungi",
+            "description": "Mari berbicara",
+            "whatsappMessage": "Halo"
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "example-employer",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "role": "Pengembang"
+          }
+        }
+      },
+      "section": "role"
+    },
+    {
+      "kind": "experience",
+      "id": "example-employer",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "contributions": [
+              "Membangun perangkat lunak"
+            ]
+          }
+        }
+      },
+      "section": "contributions"
+    },
+    {
+      "kind": "skill",
+      "id": "api-design-and-integration",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Desain & Integrasi API",
+            "description": "Merancang REST API dan mengintegrasikan layanan dengan gRPC."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "domain-driven-design-and-microservices",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Desain Berbasis Domain & Microservices",
+            "description": "Menentukan batas layanan dan kepemilikan data di sekitar domain bisnis."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "relational-database-design",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Desain Database Relasional",
+            "description": "Merancang skema database dan bekerja dengan PostgreSQL dan MySQL."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "event-driven-systems-and-messaging",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Sistem Event-Driven & Messaging",
+            "description": "Membangun alur kerja asinkron dengan RabbitMQ, retry, dan dead-letter queue."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "authentication-and-authorization",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Autentikasi & Otorisasi",
+            "description": "Menerapkan autentikasi JWT dan kontrol akses berbasis peran."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "backend-performance-and-reliability",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Performa & Keandalan Backend",
+            "description": "Menggunakan caching dan pengambilan data yang terarah, serta menangani kegagalan pesan."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "real-time-communication",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Komunikasi Real-Time",
+            "description": "Menyajikan pembaruan langsung dengan WebSocket dan Server-Sent Events."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "containerization-and-deployment",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Containerisasi & Deployment",
+            "description": "Men-deploy layanan dalam container dengan Docker di lingkungan online dan offline."
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "languages",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Bahasa"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "backend-runtimes-and-frameworks",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Runtime & Framework Backend"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "database-and-orm",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Database & ORM"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "frontend-frameworks-and-libraries",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Framework & Library Frontend"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "messaging-and-protocols",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Messaging & Protokol"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "dev-tools",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Alat Pengembang"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "other",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Lainnya"
+          }
+        }
+      }
+    }
+  ]
+}

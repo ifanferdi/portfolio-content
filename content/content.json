@@ -585,27 +585,27 @@
       "gallery": [
         {
           "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-01.webp",
-          "alt": "Arya Duta Bookstore screenshot 1",
+          "alt": "Sign-in and account registration forms beside the textbook detail page.",
           "caption": ""
         },
         {
           "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-02.webp",
-          "alt": "Arya Duta Bookstore screenshot 2",
+          "alt": "Shopping cart and checkout screens beside purchase history and transaction details.",
           "caption": ""
         },
         {
           "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-03.webp",
-          "alt": "Arya Duta Bookstore screenshot 3",
+          "alt": "User profile screens beside the administrator Data Buku book list.",
           "caption": ""
         },
         {
           "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-04.webp",
-          "alt": "Arya Duta Bookstore screenshot 4",
+          "alt": "Add book form beside transaction and shipping detail screens.",
           "caption": ""
         },
         {
           "key": "files/projects/arya-duta-bookstore/arya-duta-bookstore-05.webp",
-          "alt": "Arya Duta Bookstore screenshot 5",
+          "alt": "Distributor directory beside the book supply entry and list.",
           "caption": ""
         }
       ]
@@ -632,27 +632,27 @@
       "gallery": [
         {
           "key": "files/projects/bookstore-app/bookstore-app-01.webp",
-          "alt": "Bookstore App screenshot 1",
+          "alt": "Bookstore App login window with access role selector, username, and password.",
           "caption": ""
         },
         {
           "key": "files/projects/bookstore-app/bookstore-app-02.webp",
-          "alt": "Bookstore App screenshot 2",
+          "alt": "Main menu window with the Data Penjualan sales table, search field, Cetak Laporan, and Refresh Data buttons.",
           "caption": ""
         },
         {
           "key": "files/projects/bookstore-app/bookstore-app-03.webp",
-          "alt": "Bookstore App screenshot 3",
+          "alt": "Data Buku window with book search, catalog table, and Entri Data and Refresh Data buttons.",
           "caption": ""
         },
         {
           "key": "files/projects/bookstore-app/bookstore-app-04.webp",
-          "alt": "Bookstore App screenshot 4",
+          "alt": "Cashier Penjualan screen with line items, total due, payment tendered, and change.",
           "caption": ""
         },
         {
           "key": "files/projects/bookstore-app/bookstore-app-05.webp",
-          "alt": "Bookstore App screenshot 5",
+          "alt": "Bookstore App receipt with transaction number, item breakdown, quantity, price, and total.",
           "caption": ""
         }
       ]
@@ -681,42 +681,42 @@
       "gallery": [
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-01.webp",
-          "alt": "Login And Menu Management System screenshot 1",
+          "alt": "Login page with email, password, forgot password, and account registration links.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-02.webp",
-          "alt": "Login And Menu Management System screenshot 2",
+          "alt": "Account registration form with full name, email, password, and repeat password fields.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-03.webp",
-          "alt": "Login And Menu Management System screenshot 3",
+          "alt": "Forgot password page with email input, reset button, and back-to-login link.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-04.webp",
-          "alt": "Login And Menu Management System screenshot 4",
+          "alt": "Role page with an Add New User Role button and a table listing Administrator and Member roles.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-05.webp",
-          "alt": "Login And Menu Management System screenshot 5",
+          "alt": "Edit Profile page with email, full name, and picture upload fields.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-06.webp",
-          "alt": "Login And Menu Management System screenshot 6",
+          "alt": "Change Password page with current password, new password, and repeat password fields.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-07.webp",
-          "alt": "Login And Menu Management System screenshot 7",
+          "alt": "Menu Management page with an Add New Menu button and a menu table.",
           "caption": ""
         },
         {
           "key": "files/projects/login-and-menu-management-system/login-and-menu-management-system-08.webp",
-          "alt": "Login And Menu Management System screenshot 8",
+          "alt": "Submenu Management page with a table of menus, titles, URLs, icons, active status, and actions.",
           "caption": ""
         }
       ]
@@ -742,27 +742,27 @@
       "gallery": [
         {
           "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-01.webp",
-          "alt": "Question And Answer Forum Interface screenshot 1",
+          "alt": "LILMATH home page with Beranda, Tanya, Pertanyaan, and Bank Soal navigation links and the prompt Apa yang bisa kami bantu?",
           "caption": ""
         },
         {
           "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-02.webp",
-          "alt": "Question And Answer Forum Interface screenshot 2",
+          "alt": "Question submission page with name, topic, and question fields.",
           "caption": ""
         },
         {
           "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-03.webp",
-          "alt": "Question And Answer Forum Interface screenshot 3",
+          "alt": "Question list page showing logarithm and linear equation questions with answer buttons.",
           "caption": ""
         },
         {
           "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-04.webp",
-          "alt": "Question And Answer Forum Interface screenshot 4",
+          "alt": "Bank Soal page listing Soal UN Matematika sets from 2004 to 2015 with Lihat buttons.",
           "caption": ""
         },
         {
           "key": "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-05.webp",
-          "alt": "Question And Answer Forum Interface screenshot 5",
+          "alt": "Forum login page with name, password, and login button.",
           "caption": ""
         }
       ]
@@ -790,17 +790,17 @@
       "gallery": [
         {
           "key": "files/projects/basic-laravel-crud/basic-laravel-crud-01.webp",
-          "alt": "Basic Laravel Crud screenshot 1",
+          "alt": "Student List page showing a table of student IDs and names with Detail buttons.",
           "caption": ""
         },
         {
           "key": "files/projects/basic-laravel-crud/basic-laravel-crud-02.webp",
-          "alt": "Basic Laravel Crud screenshot 2",
+          "alt": "Student Details page showing Ifan Ferdiansyah, student ID, email, and Informatics major.",
           "caption": ""
         },
         {
           "key": "files/projects/basic-laravel-crud/basic-laravel-crud-03.webp",
-          "alt": "Basic Laravel Crud screenshot 3",
+          "alt": "Edit Student form with full name, student ID, email, and major fields.",
           "caption": ""
         }
       ]

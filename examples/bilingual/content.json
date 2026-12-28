@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "provenance": "fixture",
+  "profile": {
+    "name": "Example Person",
+    "roles": [
+      "Developer"
+    ],
+    "hook": "Example hook",
+    "about": "Example about",
+    "portrait": {
+      "key": "files/portrait.png",
+      "alt": "Example portrait"
+    },
+    "resume": {
+      "key": "files/resume.pdf",
+      "mediaType": "application/pdf"
+    },
+    "socials": {
+      "github": "https://example.com",
+      "linkedin": "https://example.com",
+      "instagram": "https://example.com"
+    },
+    "contact": {
+      "heading": "Contact",
+      "description": "Get in touch",
+      "email": null,
+      "whatsapp": {
+        "number": "6281234567890",
+        "message": "Hello"
+      }
+    }
+  },
+  "experience": [
+    {
+      "id": "example-employer",
+      "organization": "Example Company",
+      "role": "Developer",
+      "startMonth": "2022-01",
+      "endMonth": "2023-01",
+      "contributions": [
+        "Built software"
+      ],
+      "technologyIds": [
+        "ffmpeg"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "API Design & Integration",
+      "description": "Designing REST APIs and integrating services with gRPC."
+    },
+    {
+      "name": "Domain-Driven Design & Microservices",
+      "description": "Defining service boundaries and data ownership around business domains."
+    },
+    {
+      "name": "Relational Database Design",
+      "description": "Designing database schemas and working with PostgreSQL and MySQL."
+    },
+    {
+      "name": "Event-Driven Systems & Messaging",
+      "description": "Building asynchronous workflows with RabbitMQ, retries, and dead-letter queues."
+    },
+    {
+      "name": "Authentication & Authorization",
+      "description": "Implementing JWT authentication and role-based access control."
+    },
+    {
+      "name": "Backend Performance & Reliability",
+      "description": "Using caching and targeted data retrieval, and handling message failures."
+    },
+    {
+      "name": "Real-Time Communication",
+      "description": "Delivering live updates with WebSocket and Server-Sent Events."
+    },
+    {
+      "name": "Containerization & Deployment",
+      "description": "Deploying containerized services with Docker in online and offline environments."
+    }
+  ],
+  "technologies": [
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "iconUrl": "https://cdn.simpleicons.org/ffmpeg"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "iconUrl": "https://cdn.simpleicons.org/typescript"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "iconUrl": "https://cdn.simpleicons.org/javascript"
+    },
+    {
+      "id": "react",
+      "name": "React.js",
+      "iconUrl": "https://cdn.simpleicons.org/react"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "iconUrl": "https://cdn.simpleicons.org/nextdotjs"
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS",
+      "iconUrl": "https://cdn.simpleicons.org/tailwindcss"
+    },
+    {
+      "id": "next-auth",
+      "name": "NextAuth.js",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/nextauthjs/next-auth@main/docs/public/img/logo-sm.png"
+    },
+    {
+      "id": "react-hook-form",
+      "name": "React Hook Form",
+      "iconUrl": "https://cdn.simpleicons.org/reacthookform"
+    },
+    {
+      "id": "tanstack-query",
+      "name": "TanStack Query",
+      "iconUrl": "https://cdn.simpleicons.org/reactquery"
+    },
+    {
+      "id": "zustand",
+      "name": "Zustand",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/zustand/zustand-original.svg"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "iconUrl": "https://cdn.simpleicons.org/nodedotjs"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "iconUrl": "https://cdn.simpleicons.org/bun"
+    },
+    {
+      "id": "express",
+      "name": "Express.js",
+      "iconUrl": "https://cdn.simpleicons.org/express"
+    },
+    {
+      "id": "hono",
+      "name": "Hono",
+      "iconUrl": "https://cdn.simpleicons.org/hono"
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "level": "basic",
+      "iconUrl": "https://cdn.simpleicons.org/nestjs"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "iconUrl": "https://cdn.simpleicons.org/php"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "iconUrl": "https://cdn.simpleicons.org/laravel"
+    },
+    {
+      "id": "filament",
+      "name": "Filament",
+      "iconUrl": "https://cdn.simpleicons.org/filament"
+    },
+    {
+      "id": "codeigniter",
+      "name": "CodeIgniter",
+      "iconUrl": "https://cdn.simpleicons.org/codeigniter"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "level": "basic",
+      "iconUrl": "https://cdn.simpleicons.org/go"
+    },
+    {
+      "id": "go-fiber",
+      "name": "Go Fiber",
+      "level": "basic",
+      "iconUrl": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/fiber/fiber-original.svg"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "iconUrl": "https://cdn.simpleicons.org/python"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "iconUrl": "https://cdn.simpleicons.org/openjdk"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "iconUrl": "https://cdn.simpleicons.org/html5"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "iconUrl": "https://cdn.simpleicons.org/css"
+    },
+    {
+      "id": "xml",
+      "name": "XML",
+      "iconUrl": "https://cdn.simpleicons.org/xml"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "iconUrl": "https://cdn.simpleicons.org/postgresql"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "iconUrl": "https://cdn.simpleicons.org/mysql"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "iconUrl": "https://cdn.simpleicons.org/mongodb"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "iconUrl": "https://cdn.simpleicons.org/redis"
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "iconUrl": "https://cdn.simpleicons.org/prisma"
+    },
+    {
+      "id": "sequelize",
+      "name": "Sequelize",
+      "iconUrl": "https://cdn.simpleicons.org/sequelize"
+    },
+    {
+      "id": "grpc",
+      "name": "gRPC",
+      "iconUrl": "https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/grpc/grpc-original.svg"
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "iconUrl": "https://cdn.simpleicons.org/rabbitmq"
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "level": "basic",
+      "iconUrl": "https://cdn.simpleicons.org/apachekafka"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "level": "basic",
+      "iconUrl": "https://cdn.simpleicons.org/elasticsearch"
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "iconUrl": "https://cdn.simpleicons.org/meilisearch"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "iconUrl": "https://cdn.simpleicons.org/git"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "iconUrl": "https://cdn.simpleicons.org/docker"
+    },
+    {
+      "id": "kong",
+      "name": "Kong API Gateway",
+      "iconUrl": "https://cdn.simpleicons.org/kong"
+    },
+    {
+      "id": "minio",
+      "name": "MinIO",
+      "iconUrl": "https://cdn.simpleicons.org/minio"
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "iconUrl": "https://cdn.simpleicons.org/firebase"
+    },
+    {
+      "id": "midtrans",
+      "name": "Midtrans",
+      "iconUrl": "https://cdn.jsdelivr.net/npm/idn-finlogos@2.5.0/dist/png/midtrans@2x.png"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "iconUrl": "https://cdn.simpleicons.org/sentry"
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "iconUrl": "https://cdn.simpleicons.org/opentelemetry"
+    }
+  ],
+  "technologyGroups": [
+    {
+      "name": "Languages",
+      "technologyIds": [
+        "typescript",
+        "javascript",
+        "php",
+        "go",
+        "python"
+      ]
+    },
+    {
+      "name": "Backend Runtimes & Frameworks",
+      "technologyIds": [
+        "nodejs",
+        "bun",
+        "express",
+        "hono",
+        "nestjs",
+        "laravel",
+        "filament",
+        "go-fiber"
+      ]
+    },
+    {
+      "name": "Database & ORM",
+      "technologyIds": [
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "prisma",
+        "sequelize"
+      ]
+    },
+    {
+      "name": "Frontend Frameworks & Libraries",
+      "technologyIds": [
+        "react",
+        "nextjs",
+        "next-auth",
+        "react-hook-form",
+        "tanstack-query",
+        "zustand"
+      ]
+    },
+    {
+      "name": "Messaging & Protocols",
+      "technologyIds": [
+        "redis",
+        "grpc",
+        "rabbitmq",
+        "kafka"
+      ]
+    },
+    {
+      "name": "Dev Tools",
+      "technologyIds": [
+        "elasticsearch",
+        "meilisearch",
+        "git",
+        "docker",
+        "kong",
+        "minio",
+        "sentry",
+        "opentelemetry"
+      ]
+    },
+    {
+      "name": "Other",
+      "technologyIds": [
+        "ffmpeg",
+        "tailwindcss",
+        "codeigniter",
+        "java",
+        "html",
+        "css",
+        "xml",
+        "firebase",
+        "midtrans"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "id-only-project",
+      "title": "Example project",
+      "typeLabel": "Web Application",
+      "summary": "Example summary",
+      "overview": "Example overview",
+      "role": "Developer",
+      "contributions": [
+        "Built software"
+      ],
+      "technologyIds": [
+        "ffmpeg"
+      ],
+      "publishedAt": "2024-01-01",
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": []
+    },
+    {
+      "slug": "withdrawn-project",
+      "title": "Example project",
+      "typeLabel": "Web Application",
+      "summary": "Example summary",
+      "overview": "Example overview",
+      "role": "Developer",
+      "contributions": [
+        "Built software"
+      ],
+      "technologyIds": [
+        "ffmpeg"
+      ],
+      "publishedAt": "2024-01-01",
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": []
+    },
+    {
+      "slug": "legacy-project",
+      "title": "Example project",
+      "typeLabel": "Web Application",
+      "summary": "Example summary",
+      "overview": "Example overview",
+      "role": "Developer",
+      "contributions": [
+        "Built software"
+      ],
+      "technologyIds": [
+        "ffmpeg"
+      ],
+      "publishedAt": "2024-01-01",
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": []
+    }
+  ],
+  "blog": {
+    "categories": [
+      {
+        "slug": "engineering",
+        "name": "Engineering"
+      }
+    ],
+    "articleSlugs": [
+      "shared-story"
+    ]
+  }
+}

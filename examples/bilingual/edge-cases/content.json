@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "provenance": "fixture",
+  "profile": {
+    "name": "Edge Person",
+    "roles": [],
+    "hook": "Null and empty edge cases",
+    "about": "Example about text.",
+    "portrait": null,
+    "resume": null,
+    "socials": {
+      "github": null,
+      "linkedin": null,
+      "instagram": null
+    },
+    "contact": {
+      "heading": "Contact",
+      "description": "No WhatsApp or email shown here.",
+      "email": null,
+      "whatsapp": null
+    }
+  },
+  "experience": [
+    {
+      "id": "empty-role",
+      "organization": "Example Org",
+      "role": "Developer",
+      "startMonth": "2024-01",
+      "endMonth": null,
+      "contributions": [],
+      "technologyIds": []
+    }
+  ],
+  "skills": [],
+  "technologies": [],
+  "technologyGroups": [],
+  "projects": [
+    {
+      "slug": "media-edge-project",
+      "title": "Media edge project",
+      "typeLabel": "Web Application",
+      "summary": "Project summary.",
+      "overview": "Project overview.",
+      "role": "Developer",
+      "contributions": [],
+      "technologyIds": [],
+      "publishedAt": "2024-01-01",
+      "demoUrl": null,
+      "repositoryUrl": null,
+      "gallery": [
+        {
+          "key": "files/edge/base-a.svg",
+          "alt": "Base A",
+          "caption": null,
+          "webpKey": "files/edge/base-a-small.svg"
+        },
+        {
+          "key": "files/edge/base-b.svg",
+          "alt": "Base B",
+          "caption": ""
+        },
+        {
+          "key": "files/edge/base-c.svg",
+          "alt": "Base C",
+          "caption": "Base C caption",
+          "webpKey": "files/edge/base-c-small.svg"
+        }
+      ]
+    }
+  ],
+  "blog": {
+    "categories": [
+      {
+        "slug": "engineering",
+        "name": "Engineering"
+      }
+    ],
+    "articleSlugs": [
+      "image-path-story"
+    ]
+  }
+}

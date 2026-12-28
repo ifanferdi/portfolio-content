@@ -1,0 +1,3 @@
+# Unapproved drafts and editorial review records. Ignore prevents accidental
+# staging only; it is not access control. Public branches are public.
+/drafts/126/

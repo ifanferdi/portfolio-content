@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "migration": "legacy",
+  "entries": [
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "roles",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "roles": []
+          }
+        }
+      }
+    },
+    {
+      "kind": "contact",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "heading": "Kontak",
+            "description": "Tidak ada WhatsApp atau email di sini."
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "empty-role",
+      "section": "role",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "role": "Pengembang"
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "empty-role",
+      "section": "contributions",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "contributions": []
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "media-edge-project",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Proyek media",
+            "typeLabel": "Aplikasi web",
+            "summary": "Ringkasan proyek.",
+            "overview": "Gambaran proyek.",
+            "role": "Pengembang",
+            "contributions": [],
+            "media": {
+              "files/edge/base-a.svg": {
+                "alt": "Gambar A bahasa Indonesia",
+                "caption": null,
+                "key": "files/edge/locale-a.svg",
+                "webpKey": "files/edge/locale-a-small.svg"
+              },
+              "files/edge/base-b.svg": {
+                "alt": "Gambar B bahasa Indonesia",
+                "caption": ""
+              },
+              "files/edge/base-c.svg": {
+                "alt": "Gambar C bahasa Indonesia",
+                "caption": "Keterangan gambar C",
+                "key": "files/edge/locale-c.svg"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "article",
+      "id": "image-path-story",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Cerita jalur gambar",
+            "summary": "Ringkasan cerita.",
+            "media": {}
+          }
+        }
+      }
+    },
+    {
+      "kind": "category",
+      "id": "engineering",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Rekayasa"
+          }
+        }
+      }
+    }
+  ]
+}

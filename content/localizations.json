@@ -1,0 +1,746 @@
+{
+  "version": 1,
+  "migration": "legacy",
+  "entries": [
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "roles",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "roles": [
+              "Backend Developer",
+              "Fullstack Developer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "hook",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "hook": "Banyak ide saya berawal dari pikiran, “Pasti ada cara yang lebih mudah.”"
+          }
+        }
+      }
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "about",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "about": "Saya seorang software developer, dan sudah {experience} membangun backend untuk aplikasi web. Setiap aplikasi yang saya kerjakan berawal dari masalah yang ingin diselesaikan seseorang. Saya suka mencari tahu di mana orang tersendat dan apa yang bisa dilakukan aplikasi agar pekerjaan mereka lebih mudah. Belakangan ini, saya makin banyak terlibat langsung dengan hal yang dilihat dan digunakan pengguna di layar. Saya juga sedang mencoba AI tools untuk melihat di bagian mana tools tersebut membantu saya membangun dan menguji ide."
+          }
+        }
+      }
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "portrait",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "media": {
+              "files/photo.webp": {
+                "alt": "Ifan Ferdiansyah",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "profile",
+      "id": "main",
+      "section": "resume",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "resume": {
+              "key": "files/proof-cv.pdf",
+              "mediaType": "application/pdf",
+              "language": "en"
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "contact",
+      "id": "main",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "heading": "Ada yang ingin dibicarakan?",
+            "description": "Kalau kamu sedang membangun sesuatu untuk web atau sedang merekrut untuk posisi developer, saya ingin mendengar apa yang ada di pikiranmu.\n\nUntuk proyek, ceritakan apa yang sedang kamu bangun dan di bagian mana kamu butuh bantuan. Untuk posisi kerja, kirim job description dan sedikit info tentang timnya.",
+            "whatsappMessage": "Halo Ifan, aku menemukan portofoliomu dan ingin ngobrol soal sebuah peluang. Bisa ngobrol sebentar?"
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "falah-inovasi-teknologi",
+      "section": "role",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "role": "Backend Developer"
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "falah-inovasi-teknologi",
+      "section": "contributions",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "contributions": [
+              "Merancang dan mengimplementasikan microservice berbasis domain dengan Express.js dan Domain-Driven Design (DDD), menentukan batas layanan dan kepemilikan database untuk setiap domain agar modular dan mudah dirawat.",
+              "Membangun layanan Role-Based Access Control (RBAC) dengan manajemen permission dinamis dan dukungan multi-role, sehingga otorisasi API konsisten di seluruh microservice.",
+              "Menerapkan komunikasi antar-layanan melalui RESTful API dan gRPC untuk permintaan sinkron, serta RabbitMQ untuk sinkronisasi data asinkron berbasis event.",
+              "Meningkatkan keandalan pemrosesan pesan RabbitMQ dengan menambah replika worker dan menerapkan penanganan retry melalui Dead Letter Queue (DLQ), dengan maksimal tiga percobaan sebelum pesan yang terus gagal dicatat di log.",
+              "Membangun notifikasi real-time dan sinkronisasi data berbasis event menggunakan WebSocket dan Server-Sent Events (SSE), sehingga klien tidak perlu terus-menerus melakukan polling.",
+              "Mengonfigurasi dan mengelola Kong API Gateway untuk routing permintaan API, autentikasi, dan kontrol akses di seluruh layanan backend.",
+              "Menerapkan caching berbasis Redis untuk mengurangi query database yang berulang dan beban database, sehingga performa respons backend meningkat.",
+              "Mengoptimalkan pengambilan data API dengan Prisma melalui payload default seminimal mungkin dan memungkinkan klien meminta relasi yang disetujui sesuai kebutuhan lewat query parameter validate with, sehingga pengambilan data yang tidak perlu berkurang.",
+              "Mengintegrasikan Meilisearch untuk full-text search dan MinIO sebagai object storage kompatibel S3 untuk mendukung pencarian dan pengelolaan berkas media di seluruh layanan backend.",
+              "Mengelola database relasional PostgreSQL dan MySQL, juga MongoDB, untuk memenuhi kebutuhan data di seluruh layanan backend.",
+              "Mengemas layanan backend ke dalam container dan men-deploy-nya dengan Docker di environment server online maupun offline, menyesuaikan konfigurasi deployment dengan berbagai keterbatasan infrastruktur.",
+              "Berperan sebagai Technical PIC untuk proyek Unity 3D, Big Data, dan LMS, mengoordinasikan developer internal, vendor eksternal, dan stakeholder bisnis agar implementasi teknis selaras dengan kebutuhan proyek."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "digipro-lms-freelance",
+      "section": "role",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "role": "Freelance Backend Developer"
+          }
+        }
+      }
+    },
+    {
+      "kind": "experience",
+      "id": "digipro-lms-freelance",
+      "section": "contributions",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "contributions": [
+              "Membangun Learning Management System (LMS) berbasis web yang mendukung autentikasi pengguna, pengelolaan kursus, tugas, penilaian, dan rapor akademik.",
+              "Merancang dan mengimplementasikan RESTful API dengan TypeScript dan Express.js dalam arsitektur monorepo, bekerja sama dengan tim frontend dan UI/UX untuk menetapkan kontrak API.",
+              "Menerapkan autentikasi JWT dan Role-Based Access Control (RBAC) bertingkat untuk mengamankan endpoint bagi role Admin, Teacher, dan Student.",
+              "Merancang skema PostgreSQL, mengelola operasi database, mengintegrasikan MinIO untuk penyimpanan berkas, serta menangani deployment server, konfigurasi domain, dan setup environment."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "api-design-and-integration",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Desain & Integrasi API",
+            "description": "Merancang REST API dan mengintegrasikan layanan dengan gRPC."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "domain-driven-design-and-microservices",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Domain-Driven Design & Microservices",
+            "description": "Menentukan batas layanan dan kepemilikan data sesuai domain bisnis."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "relational-database-design",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Desain Database Relasional",
+            "description": "Merancang skema database dan bekerja dengan PostgreSQL dan MySQL."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "event-driven-systems-and-messaging",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Sistem Event-Driven & Messaging",
+            "description": "Membangun alur kerja asinkron dengan RabbitMQ, retry, dan dead-letter queue."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "authentication-and-authorization",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Autentikasi & Otorisasi",
+            "description": "Menerapkan autentikasi JWT dan kontrol akses berbasis peran."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "backend-performance-and-reliability",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Performa & Keandalan Backend",
+            "description": "Menggunakan caching dan pengambilan data yang terarah, serta menangani kegagalan pesan."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "real-time-communication",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Komunikasi Real-Time",
+            "description": "Mengirim pembaruan langsung dengan WebSocket dan Server-Sent Events."
+          }
+        }
+      }
+    },
+    {
+      "kind": "skill",
+      "id": "containerization-and-deployment",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Containerisasi & Deployment",
+            "description": "Men-deploy layanan dalam container dengan Docker di environment online dan offline."
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "languages",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Bahasa"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "backend-runtimes-and-frameworks",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Runtime & Framework Backend"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "database-and-orm",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Database & ORM"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "frontend-frameworks-and-libraries",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Framework & Library Frontend"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "messaging-and-protocols",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Messaging & Protokol"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "dev-tools",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Dev Tools"
+          }
+        }
+      }
+    },
+    {
+      "kind": "technologyGroup",
+      "id": "other",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Lainnya"
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "pos-apps",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "POS Apps",
+            "typeLabel": "Aplikasi Web",
+            "summary": "Aplikasi point-of-sale berbasis web untuk kasir dan manajer toko. Kasir dapat menyusun keranjang, menerapkan promosi yang berlaku, menerima pembayaran tunai atau digital, dan mencetak struk. Manajer toko dapat mengelola katalog produk serta meninjau pesanan, rincian pembayaran, dan tren penjualan.",
+            "overview": "Saya membangun proyek portofolio ini untuk menunjukkan bagaimana penjualan ritel bergerak dari layar checkout hingga catatan stok dan laporan penjualan. Kasir dapat melihat jumlah yang harus dibayar dan status pembayaran, sementara manajer toko dapat meninjau transaksi yang sama di back office.\n\nLayar kasir Next.js menyatukan katalog, keranjang, checkout, dan struk dalam satu ruang kerja. API Express menghitung harga dan diskon yang berlaku, lalu mencatat pesanan, pembayaran, dan pengurangan stok dalam satu transaksi PostgreSQL. API ini memvalidasi jumlah uang yang diserahkan dan menghitung kembalian untuk pembayaran tunai. Untuk QRIS dan virtual account, Midtrans menyediakan instruksi pembayaran dan mengirim pembaruan status ke backend.\n\nBack office menyatukan pengelolaan produk dan kategori, promosi terjadwal, riwayat pesanan, dan dasbor penjualan. Pengguna dengan izin yang sesuai dapat memfilter berdasarkan tanggal serta meninjau tren penjualan, metode pembayaran, dan produk terlaris.",
+            "role": "Full-stack Developer, System and UI Designer",
+            "contributions": [
+              "Merancang arsitektur sistem dan model data untuk produk, promosi, pesanan, pembayaran, dan stok.",
+              "Merancang dan mengembangkan antarmuka kasir dan back office Next.js, termasuk keranjang, checkout, struk, dan dasbor.",
+              "Membangun API Express untuk penetapan harga, kuota diskon, pembuatan pesanan, dan pengurangan stok.",
+              "Mengintegrasikan Midtrans untuk pembayaran QRIS dan virtual account serta menangani pembaruan status pembayaran di backend.",
+              "Menangani deployment untuk frontend dan backend."
+            ],
+            "media": {
+              "files/projects/pos-apps/pos-apps-dashboard-01.webp": {
+                "alt": "Dasbor terang dengan tren penjualan, status pesanan, pembayaran, dan produk terlaris.",
+                "caption": "Dasbor penjualan dalam mode terang."
+              },
+              "files/projects/pos-apps/pos-apps-cashier-01.webp": {
+                "alt": "Katalog produk di samping keranjang berisi lima produk dan perkiraan total.",
+                "caption": "Kasir dapat menelusuri katalog dan meninjau keranjang sebelum checkout."
+              },
+              "files/projects/pos-apps/pos-apps-checkout-01.webp": {
+                "alt": "Dialog checkout tunai yang menampilkan total pesanan, jumlah uang yang diserahkan di atas total, dan kembalian.",
+                "caption": "Pratinjau checkout menghitung kembalian sebelum kasir mengirim pembayaran."
+              },
+              "files/projects/pos-apps/pos-apps-receipt-01.webp": {
+                "alt": "Struk pesanan selesai yang menampilkan item yang dibeli dan rincian pembayaran.",
+                "caption": "Struk menampilkan item dan rincian pembayaran untuk penjualan yang telah selesai."
+              },
+              "files/projects/pos-apps/pos-apps-order-detail-01.webp": {
+                "alt": "Detail pesanan selesai yang menampilkan item yang dibeli dan informasi pembayaran.",
+                "caption": "Back office menyimpan catatan penjualan dan pembayarannya."
+              },
+              "files/projects/pos-apps/pos-apps-product-detail-01.webp": {
+                "alt": "Halaman detail produk dengan diskon terkait.",
+                "caption": "Detail produk menampilkan diskon yang terkait dengan produk tersebut."
+              },
+              "files/projects/pos-apps/pos-apps-discounts-01.webp": {
+                "alt": "Tabel diskon dengan promosi produk dan statusnya.",
+                "caption": "Manajer toko dapat meninjau diskon produk yang terjadwal."
+              },
+              "files/projects/pos-apps/pos-apps-sign-in-01.webp": {
+                "alt": "Formulir masuk POS di samping ilustrasi grafik penjualan dan contoh pesanan terbaru.",
+                "caption": "Layar masuk memadukan formulir login dengan contoh ringkasan kasir."
+              },
+              "files/projects/pos-apps/pos-apps-dashboard-dark-01.webp": {
+                "alt": "Dasbor gelap dengan tren penjualan, status pesanan, pembayaran, dan produk terlaris.",
+                "caption": "Dasbor penjualan dalam mode gelap."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "video-apps",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Video Apps",
+            "typeLabel": "Aplikasi Web",
+            "summary": "Aplikasi web untuk mengunggah, mentranskode, dan melakukan streaming video. Siapa pun dapat menelusuri dan menonton video dalam koleksi, sementara unggah dan hapus dikunci dengan access key. Berkas yang diunggah dikonversi menjadi stream HLS multi-resolusi dengan pembaruan progres langsung di layar.",
+            "overview": "Video Apps memungkinkan kamu mengunggah video, memilih gambar sampul, dan melakukan streaming di browser tanpa harus menunggu satu berkas besar selesai dimuat. Siapa pun yang membuka aplikasi dapat mencari di koleksi, memfilter berdasarkan status pemrosesan, dan menonton video yang sudah siap. Unggah dan hapus tetap dikunci dengan access key agar pengunjung sembarangan tidak dapat mengubah library.\n\nSaat kamu mengunggah video (MP4, WebM, QuickTime, atau Matroska), browser meminta presigned URL dan mengirim berkas langsung ke penyimpanan kompatibel S3, sehingga unggahan besar tidak membebani server API. Dari sana, worker BullMQ mengambil tugas tersebut dan menjalankan FFmpeg untuk mentranskode video menjadi stream HLS di berbagai resolusi hingga kualitas sumber. Selama proses berjalan, Redis Pub/Sub dan Server-Sent Events mengirim persentase progres langsung ke kartu video secara real-time.\n\nPemutaran menggunakan Video.js. Kualitas menyesuaikan otomatis dengan koneksimu, atau kamu dapat memilih resolusi sendiri (misalnya 144p hingga 1080p, tergantung sumbernya), mengubah kecepatan pemutaran, atau memakai picture-in-picture.",
+            "role": "Full-stack Developer",
+            "contributions": [
+              "Membangun koleksi video, pencarian, filter status, dan alur unggah di Next.js, React, dan TanStack Query.",
+              "Menyiapkan unggahan video dan gambar sampul langsung menggunakan presigned URL S3.",
+              "Membangun backend Express dan Bun dengan Prisma dan PostgreSQL untuk melacak metadata video dan status pemrosesan.",
+              "Membuat pipeline worker FFmpeg dan BullMQ untuk mentranskode video yang diunggah menjadi stream HLS multi-resolusi.",
+              "Menambahkan pembaruan progres transcoding langsung menggunakan Redis Pub/Sub dan Server-Sent Events.",
+              "Mengintegrasikan Video.js dengan pemutaran HLS adaptif, penggantian kualitas manual, kontrol kecepatan, dan picture-in-picture.",
+              "Menambahkan perlindungan access key untuk membatasi unggah dan hapus sambil tetap membuka pemutaran video untuk publik."
+            ],
+            "media": {
+              "files/projects/video-apps/video-apps-collection-01.webp": {
+                "alt": "Halaman koleksi video yang menampilkan empat video hasil transcoding dengan label resolusi, bilah pencarian, filter status, dan kontrol unggah.",
+                "caption": "Koleksi video utama dengan pencarian, filter status, dan pemutaran cepat."
+              },
+              "files/projects/video-apps/video-apps-transcoding-01.webp": {
+                "alt": "Halaman koleksi video yang menampilkan satu video sedang transcoding pada progres 13% bersama video lain yang siap diputar.",
+                "caption": "Kartu menampilkan progres transcoding langsung saat FFmpeg memproses video di latar belakang."
+              },
+              "files/projects/video-apps/video-apps-player-01.webp": {
+                "alt": "Modal pemutar Video.js sedang memutar winter.mp4 dengan menu kualitas HLS terbuka dari 144p hingga 1080p dan Auto.",
+                "caption": "Pemutar HLS menyesuaikan otomatis dengan kecepatan koneksi dan memungkinkan penonton mengganti resolusi secara manual."
+              },
+              "files/projects/video-apps/video-apps-upload-01.webp": {
+                "alt": "Modal unggah video dengan area drag-and-drop yang menerima berkas MP4, WebM, QuickTime, dan Matroska.",
+                "caption": "Pengguna dapat menyeret berkas video ke area unggah dan memilih gambar sampul sebelum mengunggah."
+              },
+              "files/projects/video-apps/video-apps-thumbnail-picker-01.webp": {
+                "alt": "Modal unggah video yang menampilkan pratinjau bingkai penguin dan penggeser pada 03:28 dari 12:03 untuk memilih gambar sampul.",
+                "caption": "Sebelum mengunggah, pengguna dapat menelusuri video untuk memilih gambar sampul."
+              },
+              "files/projects/video-apps/video-apps-upload-progress-01.webp": {
+                "alt": "Modal unggah video yang menampilkan progres unggah berkas langsung pada 22% disertai catatan bahwa transcoding server berjalan setelahnya.",
+                "caption": "Modal melacak progres unggah langsung sebelum menyerahkan transcoding ke server."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "arya-duta-bookstore",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Toko Buku Arya Duta",
+            "typeLabel": "Aplikasi Android",
+            "summary": "Aplikasi toko buku Arya Duta berbasis Android yang dibangun dengan Java dan Firebase Cloud Firestore, dengan akses terpisah untuk karyawan (administrator) dan pelanggan (pengguna).",
+            "overview": "Aplikasi toko buku Android untuk Arya Duta yang dibangun dengan Java dan layout XML, didukung Firebase Cloud Firestore. Aplikasi ini mendukung dua tingkat akses berbasis peran: karyawan (administrator) untuk mengelola inventaris buku dan pesanan, serta pelanggan (pengguna) untuk menelusuri dan membeli buku.",
+            "role": "Android Developer",
+            "contributions": [
+              "Membangun aplikasi Android dengan Java dan layout XML.",
+              "Mengintegrasikan Firebase Cloud Firestore untuk data katalog buku dan transaksi secara real-time.",
+              "Menerapkan akses berbasis peran untuk karyawan (administrator) dan pelanggan (pengguna)."
+            ],
+            "media": {
+              "files/projects/arya-duta-bookstore/arya-duta-bookstore-01.webp": {
+                "alt": "Formulir masuk dan daftar akun di samping halaman detail buku pelajaran.",
+                "caption": ""
+              },
+              "files/projects/arya-duta-bookstore/arya-duta-bookstore-02.webp": {
+                "alt": "Keranjang dan checkout di samping riwayat pembelian beserta detail transaksi.",
+                "caption": ""
+              },
+              "files/projects/arya-duta-bookstore/arya-duta-bookstore-03.webp": {
+                "alt": "Profil pengguna di samping daftar Data Buku untuk administrator.",
+                "caption": ""
+              },
+              "files/projects/arya-duta-bookstore/arya-duta-bookstore-04.webp": {
+                "alt": "Formulir tambah data buku di samping detail transaksi dan pengiriman.",
+                "caption": ""
+              },
+              "files/projects/arya-duta-bookstore/arya-duta-bookstore-05.webp": {
+                "alt": "Daftar distributor di samping daftar pasok buku.",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "bookstore-app",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Aplikasi Toko Buku",
+            "typeLabel": "Aplikasi Desktop",
+            "summary": "Aplikasi toko buku berbasis desktop yang dibangun di NetBeans IDE dengan Java dan MySQL, dengan akses terpisah untuk administrator dan kasir.",
+            "overview": "Aplikasi manajemen toko buku dan point-of-sale desktop yang dibangun dengan Java menggunakan NetBeans IDE dan database MySQL. Aplikasi ini menyediakan dua tingkat akses: administrator untuk mengelola inventaris dan laporan, serta pengguna (kasir) untuk menangani transaksi penjualan.",
+            "role": "Desktop Application Developer",
+            "contributions": [
+              "Mengembangkan aplikasi desktop Java di NetBeans IDE.",
+              "Merancang dan menghubungkan database MySQL untuk buku, pengguna, dan transaksi.",
+              "Menerapkan peran akses administrator dan kasir."
+            ],
+            "media": {
+              "files/projects/bookstore-app/bookstore-app-01.webp": {
+                "alt": "Jendela login Aplikasi Toko Buku dengan pilihan akses, username, dan password.",
+                "caption": ""
+              },
+              "files/projects/bookstore-app/bookstore-app-02.webp": {
+                "alt": "Halaman Menu Utama dengan tabel Data Penjualan, pencarian, tombol Cetak Laporan, dan Refresh Data.",
+                "caption": ""
+              },
+              "files/projects/bookstore-app/bookstore-app-03.webp": {
+                "alt": "Halaman Data Buku dengan pencarian, tabel daftar buku, serta tombol Entri Data dan Refresh Data.",
+                "caption": ""
+              },
+              "files/projects/bookstore-app/bookstore-app-04.webp": {
+                "alt": "Halaman Penjualan kasir dengan daftar barang, total belanja, nominal bayar, dan kembalian.",
+                "caption": ""
+              },
+              "files/projects/bookstore-app/bookstore-app-05.webp": {
+                "alt": "Nota transaksi Toko Buku dengan nomor transaksi, rincian barang, jumlah, harga, dan total.",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "login-and-menu-management-system",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Sistem Login dan Manajemen Menu",
+            "typeLabel": "Aplikasi Web",
+            "summary": "Sistem login dan manajemen menu yang dibangun dengan CodeIgniter, MySQL, dan Bootstrap.",
+            "overview": "Sistem autentikasi dan manajemen menu berbasis peran untuk web, dibangun dengan CodeIgniter, MySQL, dan Bootstrap. Administrator dapat mengelola akses pengguna dan menu navigasi dinamis.",
+            "role": "Web Developer",
+            "contributions": [
+              "Menerapkan autentikasi pengguna dan penanganan sesi di CodeIgniter.",
+              "Membangun manajemen menu dinamis dan akses berbasis peran dengan dukungan MySQL.",
+              "Menata antarmuka menggunakan Bootstrap dan HTML."
+            ],
+            "media": {
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-01.webp": {
+                "alt": "Halaman login dengan kolom email, kata sandi, tautan lupa kata sandi, dan pendaftaran akun.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-02.webp": {
+                "alt": "Formulir pendaftaran akun dengan kolom nama lengkap, email, kata sandi, dan ulangi kata sandi.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-03.webp": {
+                "alt": "Halaman lupa kata sandi dengan kolom email, tombol reset, dan tautan kembali ke login.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-04.webp": {
+                "alt": "Halaman Role dengan tombol tambah role serta tabel role Administrator dan Member.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-05.webp": {
+                "alt": "Halaman Edit Profile dengan kolom email, nama lengkap, dan unggah foto.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-06.webp": {
+                "alt": "Halaman Change Password dengan kolom kata sandi saat ini, kata sandi baru, dan ulangi kata sandi.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-07.webp": {
+                "alt": "Halaman Menu Management dengan tombol tambah menu dan tabel daftar menu.",
+                "caption": ""
+              },
+              "files/projects/login-and-menu-management-system/login-and-menu-management-system-08.webp": {
+                "alt": "Halaman Submenu Management dengan tabel menu, judul, URL, ikon, status aktif, serta aksi.",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "question-and-answer-forum-interface",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Antarmuka Forum Tanya Jawab",
+            "typeLabel": "Antarmuka Web",
+            "summary": "Antarmuka web forum tanya jawab yang dibuat dengan HTML dan CSS.",
+            "overview": "Antarmuka web front-end statis untuk forum tanya jawab yang dibangun dengan HTML semantik dan CSS khusus.",
+            "role": "Front-end Developer",
+            "contributions": [
+              "Merancang dan menyusun tata letak forum menggunakan HTML.",
+              "Menata utas pertanyaan, navigasi, dan komponen responsif dengan CSS."
+            ],
+            "media": {
+              "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-01.webp": {
+                "alt": "Beranda LILMATH dengan navigasi Beranda, Tanya, Pertanyaan, Bank Soal, dan teks Apa yang bisa kami bantu?",
+                "caption": ""
+              },
+              "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-02.webp": {
+                "alt": "Halaman ajukan pertanyaan dengan formulir nama, materi, dan isi pertanyaan.",
+                "caption": ""
+              },
+              "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-03.webp": {
+                "alt": "Halaman daftar pertanyaan dengan soal logaritma dan persamaan linier serta tombol jawab.",
+                "caption": ""
+              },
+              "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-04.webp": {
+                "alt": "Halaman Bank Soal dengan daftar Soal UN Matematika dari 2004 hingga 2015 dan tombol Lihat.",
+                "caption": ""
+              },
+              "files/projects/question-and-answer-forum-interface/question-and-answer-forum-interface-05.webp": {
+                "alt": "Halaman login forum dengan kolom nama, kata sandi, dan tombol login.",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "basic-laravel-crud",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "CRUD Laravel Dasar",
+            "typeLabel": "Aplikasi Web",
+            "summary": "Aplikasi CRUD Laravel dasar yang dibangun dengan Laravel, database MySQL, dan Bootstrap.",
+            "overview": "Aplikasi web Create, Read, Update, dan Delete (CRUD) dasar yang dibangun dengan Laravel, MySQL, dan Bootstrap.",
+            "role": "Web Developer",
+            "contributions": [
+              "Menerapkan route, controller, dan model Eloquent untuk CRUD di Laravel.",
+              "Mengonfigurasi migrasi database MySQL dan menata tampilan dengan Bootstrap."
+            ],
+            "media": {
+              "files/projects/basic-laravel-crud/basic-laravel-crud-01.webp": {
+                "alt": "Halaman Student List dengan tabel NIM dan nama siswa serta tombol Detail.",
+                "caption": ""
+              },
+              "files/projects/basic-laravel-crud/basic-laravel-crud-02.webp": {
+                "alt": "Halaman Student Details dengan data Ifan Ferdiansyah, NIM, email, dan jurusan Informatika.",
+                "caption": ""
+              },
+              "files/projects/basic-laravel-crud/basic-laravel-crud-03.webp": {
+                "alt": "Formulir Edit Student dengan kolom nama lengkap, NIM, email, dan jurusan.",
+                "caption": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "project",
+      "id": "kalkulator-android",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "title": "Kalkulator (Android)",
+            "typeLabel": "Aplikasi Android",
+            "summary": "Aplikasi kalkulator berbasis Android yang dibuat menggunakan library mXparser.",
+            "overview": "Aplikasi kalkulator Android yang dibangun dengan Java dan XML untuk mengevaluasi ekspresi matematika menggunakan library mXparser.",
+            "role": "Android Developer",
+            "contributions": [
+              "Merancang UI kalkulator dalam XML.",
+              "Mengintegrasikan library mXparser di Java untuk mengurai dan mengevaluasi ekspresi."
+            ],
+            "media": {
+              "files/projects/kalkulator-android/kalkulator-android-01.png": {
+                "alt": "Tangkapan layar aplikasi Kalkulator Android",
+                "caption": "Layar utama aplikasi kalkulator Android."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "category",
+      "id": "case-study",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Studi Kasus"
+          }
+        }
+      }
+    },
+    {
+      "kind": "category",
+      "id": "business-logic",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Logika Bisnis"
+          }
+        }
+      }
+    },
+    {
+      "kind": "category",
+      "id": "architecture",
+      "locales": {
+        "id": {
+          "status": "ready",
+          "fields": {
+            "name": "Arsitektur"
+          }
+        }
+      }
+    }
+  ]
+}
